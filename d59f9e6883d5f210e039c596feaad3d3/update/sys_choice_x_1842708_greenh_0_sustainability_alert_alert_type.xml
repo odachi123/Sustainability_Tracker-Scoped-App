@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="alert_type" table="x_1842708_greenh_0_sustainability_alert" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>alert_type</element>
+            <name>x_1842708_greenh_0_sustainability_alert</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 09:29:52</sys_created_on>
+            <sys_id>363b175d8395b210e039c596feaad307</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>alert_type</sys_name>
+            <sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+            <sys_update_name>sys_choice_x_1842708_greenh_0_sustainability_alert_alert_type</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 09:29:52</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>alert_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Threshold Exceeded</label>
+            <language>en</language>
+            <name>x_1842708_greenh_0_sustainability_alert</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 09:29:52</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>fe3b175d8395b210e039c596feaad306</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 09:29:52</sys_updated_on>
+            <value>threshold_exceeded</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>alert_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Anomaly Detected</label>
+            <language>en</language>
+            <name>x_1842708_greenh_0_sustainability_alert</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 09:29:52</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f63b175d8395b210e039c596feaad308</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 09:29:52</sys_updated_on>
+            <value>anomaly_detected</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>alert_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Prediction Warning</label>
+            <language>en</language>
+            <name>x_1842708_greenh_0_sustainability_alert</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 09:29:52</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>363b175d8395b210e039c596feaad309</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 09:29:52</sys_updated_on>
+            <value>prediction_warning</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>alert_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Goal At Risk</label>
+            <language>en</language>
+            <name>x_1842708_greenh_0_sustainability_alert</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 09:29:52</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>723b175d8395b210e039c596feaad30a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 09:29:52</sys_updated_on>
+            <value>goal_at_risk</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>alert_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Data Quality Issue</label>
+            <language>en</language>
+            <name>x_1842708_greenh_0_sustainability_alert</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 09:29:52</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>763b175d8395b210e039c596feaad317</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 09:29:52</sys_updated_on>
+            <value>data_quality_issue</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>
