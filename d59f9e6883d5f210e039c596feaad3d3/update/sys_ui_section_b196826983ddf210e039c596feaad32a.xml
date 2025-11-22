@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Model &amp; Accuracy" section_id="b196826983ddf210e039c596feaad32a" sys_domain="global" table="x_1842708_greenh_0_ai_prediction" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>model_used</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 21:58:34</sys_created_on>
+            <sys_id>ce96826983ddf210e039c596feaad363</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Model &amp; Accuracy" display_value="Model &amp; Accuracy" name="x_1842708_greenh_0_ai_prediction" sys_domain="global" view="Default view">b196826983ddf210e039c596feaad32a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 21:58:34</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>confidence_score</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 21:58:34</sys_created_on>
+            <sys_id>c696826983ddf210e039c596feaad364</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Model &amp; Accuracy" display_value="Model &amp; Accuracy" name="x_1842708_greenh_0_ai_prediction" sys_domain="global" view="Default view">b196826983ddf210e039c596feaad32a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 21:58:34</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>ai_insights</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 21:58:34</sys_created_on>
+            <sys_id>ce96826983ddf210e039c596feaad364</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Model &amp; Accuracy" display_value="Model &amp; Accuracy" name="x_1842708_greenh_0_ai_prediction" sys_domain="global" view="Default view">b196826983ddf210e039c596feaad32a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 21:58:34</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 21:58:34</sys_created_on>
+            <sys_id>c696826983ddf210e039c596feaad365</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Model &amp; Accuracy" display_value="Model &amp; Accuracy" name="x_1842708_greenh_0_ai_prediction" sys_domain="global" view="Default view">b196826983ddf210e039c596feaad32a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 21:58:34</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>model_version</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 21:58:34</sys_created_on>
+            <sys_id>ce96826983ddf210e039c596feaad365</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Model &amp; Accuracy" display_value="Model &amp; Accuracy" name="x_1842708_greenh_0_ai_prediction" sys_domain="global" view="Default view">b196826983ddf210e039c596feaad32a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 21:58:34</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>accuracy_percentage</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 21:58:34</sys_created_on>
+            <sys_id>c696826983ddf210e039c596feaad366</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Model &amp; Accuracy" display_value="Model &amp; Accuracy" name="x_1842708_greenh_0_ai_prediction" sys_domain="global" view="Default view">b196826983ddf210e039c596feaad32a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 21:58:34</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Model &amp; Accuracy</caption>
+            <header>false</header>
+            <name>x_1842708_greenh_0_ai_prediction</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 21:58:33</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b196826983ddf210e039c596feaad32a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1842708_greenh_0_ai_prediction</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+            <sys_update_name>sys_ui_section_b196826983ddf210e039c596feaad32a</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 21:58:33</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

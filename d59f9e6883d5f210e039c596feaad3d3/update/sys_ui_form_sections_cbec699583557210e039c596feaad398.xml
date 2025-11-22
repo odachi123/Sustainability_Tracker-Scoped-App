@@ -10,23 +10,79 @@
             <sys_mod_count>0</sys_mod_count>
             <sys_overrides/>
             <sys_ui_form display_value="x_1842708_greenh_0_sustainability_initiative" name="x_1842708_greenh_0_sustainability_initiative" sys_domain="global" view="Default view">cbec699583557210e039c596feaad398</sys_ui_form>
-            <sys_ui_section caption="Initiative Details Section" display_value="Initiative Details Section" name="x_1842708_greenh_0_sustainability_initiative" sys_domain="global" view="Default view">3237405183153210e039c596feaad31b</sys_ui_section>
+            <sys_ui_section caption="Initiative Overview" display_value="Initiative Overview" name="x_1842708_greenh_0_sustainability_initiative" sys_domain="global" view="Default view">3237405183153210e039c596feaad31b</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
             <sys_updated_on>2025-11-18 01:27:55</sys_updated_on>
         </sys_ui_form_section>
         <sys_ui_form_section action="INSERT_OR_UPDATE">
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-11-18 01:27:55</sys_created_on>
+            <sys_created_on>2025-11-18 17:33:11</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>cbec699583557210e039c596feaad39d</sys_id>
+            <sys_id>aad94dad8395f210e039c596feaad3eb</sys_id>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1842708_greenh_0_sustainability_initiative" name="x_1842708_greenh_0_sustainability_initiative" sys_domain="global" view="Default view">cbec699583557210e039c596feaad398</sys_ui_form>
+            <sys_ui_section caption="Ownership &amp; Responsibility" display_value="Ownership &amp; Responsibility" name="x_1842708_greenh_0_sustainability_initiative" sys_domain="global" view="Default view">6ed94dad8395f210e039c596feaad3d8</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 17:33:12</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 17:33:12</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>f6d94dad8395f210e039c596feaad3ef</sys_id>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1842708_greenh_0_sustainability_initiative" name="x_1842708_greenh_0_sustainability_initiative" sys_domain="global" view="Default view">cbec699583557210e039c596feaad398</sys_ui_form>
+            <sys_ui_section caption="Timeline &amp; Resources" display_value="Timeline &amp; Resources" name="x_1842708_greenh_0_sustainability_initiative" sys_domain="global" view="Default view">e2d94dad8395f210e039c596feaad3da</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 17:33:12</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 17:33:12</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3ad94dad8395f210e039c596feaad3f3</sys_id>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1842708_greenh_0_sustainability_initiative" name="x_1842708_greenh_0_sustainability_initiative" sys_domain="global" view="Default view">cbec699583557210e039c596feaad398</sys_ui_form>
+            <sys_ui_section caption="Environmental Impact Metrics" display_value="Environmental Impact Metrics" name="x_1842708_greenh_0_sustainability_initiative" sys_domain="global" view="Default view">26d94dad8395f210e039c596feaad3db</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 17:33:12</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 17:33:12</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>7ed94dad8395f210e039c596feaad3f7</sys_id>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1842708_greenh_0_sustainability_initiative" name="x_1842708_greenh_0_sustainability_initiative" sys_domain="global" view="Default view">cbec699583557210e039c596feaad398</sys_ui_form>
+            <sys_ui_section caption="Progress Tracking" display_value="Progress Tracking" name="x_1842708_greenh_0_sustainability_initiative" sys_domain="global" view="Default view">2ed94dad8395f210e039c596feaad3e8</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 17:33:12</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 18:07:15</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>a9a195618319f210e039c596feaad359</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_overrides/>
             <sys_ui_form display_value="x_1842708_greenh_0_sustainability_initiative" name="x_1842708_greenh_0_sustainability_initiative" sys_domain="global" view="Default view">cbec699583557210e039c596feaad398</sys_ui_form>
-            <sys_ui_section caption="Resource &amp; Timeline Section" display_value="Resource &amp; Timeline Section" name="x_1842708_greenh_0_sustainability_initiative" sys_domain="global" view="Default view">43ec699583557210e039c596feaad397</sys_ui_section>
+            <sys_ui_section caption="Related Records" display_value="Related Records" name="x_1842708_greenh_0_sustainability_initiative" sys_domain="global" view="Default view">59a195618319f210e039c596feaad32b</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-11-18 01:27:55</sys_updated_on>
+            <sys_updated_on>2025-11-18 18:07:15</sys_updated_on>
         </sys_ui_form_section>
         <sys_ui_form action="INSERT_OR_UPDATE">
             <name>x_1842708_greenh_0_sustainability_initiative</name>

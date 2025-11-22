@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>false</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_1842708_greenh_0_sustainability_goal</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Assess Goal Risk</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous) {
+// Calculate expected progress vs actual
+var start = new GlideDateTime(current.start_date);
+var target = new GlideDateTime(current.target_date);
+var now = new GlideDateTime();
+var totalDays = gs.dateDiff(start.getValue(), target.getValue(), true) / (1000 * 60 * 60 * 24);
+var daysPassed = gs.dateDiff(start.getValue(), now.getValue(), true) / (1000 * 60 * 60 * 24);
+if (totalDays > 0 && daysPassed > 0) {
+var expectedProgress = (daysPassed / totalDays) * 100;
+var actualProgress = parseFloat(current.progress_percentage) || 0;
+// If behind by more than 20%, mark at risk
+if (actualProgress < (expectedProgress - 20)) {
+current.status = 'At Risk';
+current.u_risk_flag = true;
+} else if (current.status == 'At Risk' && actualProgress >= expectedProgress) {
+current.status = 'Active'; // Back on track
+current.u_risk_flag = false;
+}
+}
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-22 20:09:53</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>0b53dafe83953610e039c596feaad3fa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Assess Goal Risk</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_update_name>sys_script_0b53dafe83953610e039c596feaad3fa</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-22 20:09:53</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=0b53dafe83953610e039c596feaad3fa"/>
+</record_update>

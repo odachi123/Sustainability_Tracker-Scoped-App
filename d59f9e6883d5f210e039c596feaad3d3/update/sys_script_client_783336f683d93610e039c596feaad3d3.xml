@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field/>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>Prediction Confidence Visual Indicator</name>
+        <order/>
+        <script><![CDATA[function onLoad() {
+    var confidence = g_form.getValue('confidence_score');
+    
+    if (confidence >= 90) {
+        g_form.addInfoMessage(']]>🎯<![CDATA[ VERY HIGH CONFIDENCE: This prediction is highly reliable (90%+)');
+    } else if (confidence >= 80) {
+        g_form.addInfoMessage('✅ HIGH CONFIDENCE: This prediction is reliable (80-89%)');
+    } else if (confidence >= 70) {
+        g_form.addInfoMessage('⚠️ MODERATE CONFIDENCE: Use with caution (70-79%)');
+    } else if (confidence < 70) {
+        g_form.addWarningMessage('⚠️ LOW CONFIDENCE: This prediction may be unreliable (<70%). More data needed.');
+    }
+    
+    // If prediction is validated, show accuracy
+    var status = g_form.getValue('status');
+    var accuracy = g_form.getValue('accuracy_percentage');
+    
+    if (status === 'Validated' && accuracy) {
+        g_form.addInfoMessage(']]>📊<![CDATA[ Model Accuracy: ' + accuracy + '% - Prediction validated against actual consumption');
+    }
+}
+
+]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-22 22:28:50</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>783336f683d93610e039c596feaad3d3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Prediction Confidence Visual Indicator</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_update_name>sys_script_client_783336f683d93610e039c596feaad3d3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-22 22:28:50</sys_updated_on>
+        <table>x_1842708_greenh_0_ai_prediction</table>
+        <type>onLoad</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

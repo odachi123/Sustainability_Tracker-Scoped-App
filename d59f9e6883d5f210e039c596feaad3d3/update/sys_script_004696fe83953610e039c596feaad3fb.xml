@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>false</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_1842708_greenh_0_sustainability_training_record</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Training Completion</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous) {
+// When training status changes to Completed
+if (current.status == 'Completed' && previous.status != 'Completed') {
+// Set completion date
+current.completion_date = new GlideDateTime();
+// Calculate completion rate
+var enrolled = parseInt(current.current_enrollment) || 0;
+var completed = 0;
+// Count who completed
+var gr = new GlideAggregate('x_algo_gh_training_enrollment');
+gr.addQuery('training_program', current.sys_id);
+gr.addQuery('completion_status', 'Completed');
+gr.addAggregate('COUNT');
+gr.query();
+if (gr.next()) {
+completed = parseInt(gr.getAggregate('COUNT'));
+}
+if (enrolled > 0) {
+current.completion_rate = ((completed / enrolled) * 100).toFixed(2);
+}
+}
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-22 20:21:30</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>004696fe83953610e039c596feaad3fb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Training Completion</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_update_name>sys_script_004696fe83953610e039c596feaad3fb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-22 20:21:30</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=004696fe83953610e039c596feaad3fb"/>
+</record_update>

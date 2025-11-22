@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Assignment &amp; Resolution " section_id="fc1c7561839df210e039c596feaad3a5" sys_domain="global" table="x_1842708_greenh_0_sustainability_alert" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>assigned_to</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 21:12:37</sys_created_on>
+            <sys_id>b41c7561839df210e039c596feaad3e0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Assignment &amp; Resolution " display_value="Assignment &amp; Resolution " name="x_1842708_greenh_0_sustainability_alert" sys_domain="global" view="Default view">fc1c7561839df210e039c596feaad3a5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 21:12:37</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>acknowledged_date</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 21:12:37</sys_created_on>
+            <sys_id>bc1c7561839df210e039c596feaad3e0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Assignment &amp; Resolution " display_value="Assignment &amp; Resolution " name="x_1842708_greenh_0_sustainability_alert" sys_domain="global" view="Default view">fc1c7561839df210e039c596feaad3a5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 21:12:37</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 21:12:37</sys_created_on>
+            <sys_id>b41c7561839df210e039c596feaad3e1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Assignment &amp; Resolution " display_value="Assignment &amp; Resolution " name="x_1842708_greenh_0_sustainability_alert" sys_domain="global" view="Default view">fc1c7561839df210e039c596feaad3a5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 21:12:37</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>acknowledged_by</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 21:12:37</sys_created_on>
+            <sys_id>bc1c7561839df210e039c596feaad3e1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Assignment &amp; Resolution " display_value="Assignment &amp; Resolution " name="x_1842708_greenh_0_sustainability_alert" sys_domain="global" view="Default view">fc1c7561839df210e039c596feaad3a5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 21:12:37</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>resolution_notes</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 21:12:37</sys_created_on>
+            <sys_id>b41c7561839df210e039c596feaad3e2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Assignment &amp; Resolution " display_value="Assignment &amp; Resolution " name="x_1842708_greenh_0_sustainability_alert" sys_domain="global" view="Default view">fc1c7561839df210e039c596feaad3a5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 21:12:37</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>root_cause</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 21:12:37</sys_created_on>
+            <sys_id>bc1c7561839df210e039c596feaad3e2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Assignment &amp; Resolution " display_value="Assignment &amp; Resolution " name="x_1842708_greenh_0_sustainability_alert" sys_domain="global" view="Default view">fc1c7561839df210e039c596feaad3a5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 21:12:37</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Assignment &amp; Resolution </caption>
+            <header>false</header>
+            <name>x_1842708_greenh_0_sustainability_alert</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 21:12:36</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>fc1c7561839df210e039c596feaad3a5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1842708_greenh_0_sustainability_alert</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+            <sys_update_name>sys_ui_section_fc1c7561839df210e039c596feaad3a5</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 21:12:36</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

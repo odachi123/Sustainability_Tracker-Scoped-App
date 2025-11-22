@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="1b9415298319f210e039c596feaad38d" sys_domain="global" table="x_1842708_greenh_0_energy_consuption" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 18:20:12</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>d79415298319f210e039c596feaad390</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1842708_greenh_0_energy_consuption" name="x_1842708_greenh_0_energy_consuption" sys_domain="global" view="Default view">1b9415298319f210e039c596feaad38d</sys_ui_form>
+            <sys_ui_section caption="Consumption Details" display_value="Consumption Details" name="x_1842708_greenh_0_energy_consuption" sys_domain="global" view="Default view">b015729583157210e039c596feaad32d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 18:20:12</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 18:20:12</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>179415298319f210e039c596feaad391</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1842708_greenh_0_energy_consuption" name="x_1842708_greenh_0_energy_consuption" sys_domain="global" view="Default view">1b9415298319f210e039c596feaad38d</sys_ui_form>
+            <sys_ui_section caption="Location &amp; Source" display_value="Location &amp; Source" name="x_1842708_greenh_0_energy_consuption" sys_domain="global" view="Default view">979415298319f210e039c596feaad389</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 18:20:12</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 18:20:12</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>139415298319f210e039c596feaad395</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1842708_greenh_0_energy_consuption" name="x_1842708_greenh_0_energy_consuption" sys_domain="global" view="Default view">1b9415298319f210e039c596feaad38d</sys_ui_form>
+            <sys_ui_section caption="Verification" display_value="Verification" name="x_1842708_greenh_0_energy_consuption" sys_domain="global" view="Default view">d79415298319f210e039c596feaad38a</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 18:20:12</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 18:20:12</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>9f9415298319f210e039c596feaad398</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1842708_greenh_0_energy_consuption" name="x_1842708_greenh_0_energy_consuption" sys_domain="global" view="Default view">1b9415298319f210e039c596feaad38d</sys_ui_form>
+            <sys_ui_section caption="Additional Information" display_value="Additional Information" name="x_1842708_greenh_0_energy_consuption" sys_domain="global" view="Default view">1b9415298319f210e039c596feaad38b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 18:20:12</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 18:20:12</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>139415298319f210e039c596feaad39d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1842708_greenh_0_energy_consuption" name="x_1842708_greenh_0_energy_consuption" sys_domain="global" view="Default view">1b9415298319f210e039c596feaad38d</sys_ui_form>
+            <sys_ui_section caption="Relation Records" display_value="Relation Records" name="x_1842708_greenh_0_energy_consuption" sys_domain="global" view="Default view">5b9415298319f210e039c596feaad38c</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 18:20:12</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1842708_greenh_0_energy_consuption</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 18:20:12</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1b9415298319f210e039c596feaad38d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1842708_greenh_0_energy_consuption</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+            <sys_update_name>sys_ui_form_sections_1b9415298319f210e039c596feaad38d</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-18 18:20:12</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

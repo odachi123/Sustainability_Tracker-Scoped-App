@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>false</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_1842708_greenh_0_sustainability_training_record</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition table="x_1842708_greenh_0_sustainability_training_record">completion_statusCHANGESTOcompleted^score=70^EQ<item display_value="Completed" endquery="false" field="completion_status" goto="false" newquery="false" operator="CHANGESTO" or="false" value="completed"/>
+            <item endquery="false" field="score" goto="false" newquery="false" operator="=" or="false" value="70"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter_condition>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Calculate Certificate Expiry Date</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+    
+    // Calculate expiry date (2 years from completion)
+    if (current.completion_date) {
+        var expiryDate = new GlideDateTime(current.completion_date);
+        expiryDate.addYearsLocalTime(2);
+        current.certification_valid_until = expiryDate;
+        
+        gs.addInfoMessage(']]>🎉<![CDATA[ Congratulations! Your certification is valid until ' + expiryDate.getDisplayValue());
+    }
+    
+})(current, previous);
+
+]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-22 21:51:13</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c4daea3683993610e039c596feaad370</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Calculate Certificate Expiry Date</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_update_name>sys_script_c4daea3683993610e039c596feaad370</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-22 21:51:13</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=c4daea3683993610e039c596feaad370"/>
+</record_update>
