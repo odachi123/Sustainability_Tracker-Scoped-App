@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="ai_learning_plan" label="AI Learning Plan" language="en" table="x_1842708_greenh_0_sustainability_training_record">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>ai_learning_plan</element>
+            <help/>
+            <hint/>
+            <label>AI Learning Plan</label>
+            <language>en</language>
+            <name>x_1842708_greenh_0_sustainability_training_record</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-23 11:23:45</sys_created_on>
+            <sys_id>b3356503835d3210e039c596feaad360</sys_id>
+            <sys_mod_count>7</sys_mod_count>
+            <sys_name>AI Learning Plan</sys_name>
+            <sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+            <sys_update_name>sys_documentation_x_1842708_greenh_0_sustainability_training_record_ai_learning_plan_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-23 11:54:51</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

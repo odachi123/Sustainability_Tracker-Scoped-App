@@ -1,0 +1,785 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=2480000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Generates AI-powered personalized learning plans when employees enroll in training.
+</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>ai_training_assistant__personalized_learning_path</internal_name>
+        <label_cache>[{"name":"Created_1.current","label":"Trigger - Record Created➛Sustainability Training Record Record","reference":"x_1842708_greenh_0_sustainability_training_record","reference_display":"Sustainability Training Record","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"05adcb51-a922-4958-9752-0179d9b8b564":["record"]},"attributes":{"":""}},{"name":"05adcb51-a922-4958-9752-0179d9b8b564.record.ai_learning_plan","label":"1 - Update Record➛Sustainability Training Record Record➛AI Learning Plan","reference":"","reference_display":"AI Learning Plan","type":"string","base_type":"string","parent_table_name":"x_1842708_greenh_0_sustainability_training_record","column_name":"ai_learning_plan","usedInstances":{}},{"name":"Created_1.current.employee","label":"Trigger - Record Created➛Sustainability Training Record Record➛Employee","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1842708_greenh_0_sustainability_training_record","column_name":"employee","usedInstances":{"7aa52319-63ab-4b7f-89e6-5d265cbad3ca":["ah_to"]}}]</label_cache>
+        <master_snapshot>76d1f94f839d3210e039c596feaad3a1</master_snapshot>
+        <master_snapshot_digest/>
+        <name> AI Training Assistant &amp; Personalized Learning Path</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>fad13d4f839d3210e039c596feaad32d</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 11:37:30</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>cd68a5c7835d3210e039c596feaad3f3</sys_id>
+        <sys_mod_count>29</sys_mod_count>
+        <sys_name> AI Training Assistant &amp; Personalized Learning Path</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_update_name>sys_hub_flow_cd68a5c7835d3210e039c596feaad3f3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 12:18:51</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record display_value="Created 2025-11-23 13:15:38">fb11710f839d3210e039c596feaad381</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=cd68a5c7835d3210e039c596feaad3f3"/>
+    <sys_variable_value action="delete_multiple" query="document_key=cd68a5c7835d3210e039c596feaad3f3"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_1842708_greenh_0_sustainability_training_record">^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 12:18:51</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>fad13d4f839d3210e039c596feaad32d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 12:18:51</sys_updated_on>
+        <table>x_1842708_greenh_0_sustainability_training_record</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>cd68a5c7835d3210e039c596feaad3f3</identifier>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 12:18:51</sys_created_on>
+        <sys_id>0bd13d4f839d3210e039c596feaad32e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 12:18:51</sys_updated_on>
+        <trigger display_value="">fad13d4f839d3210e039c596feaad32d</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=cd68a5c7835d3210e039c596feaad3f3^sys_idNOT IN0bd13d4f839d3210e039c596feaad32e"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=cd68a5c7835d3210e039c596feaad3f3"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=cd68a5c7835d3210e039c596feaad3f3^sys_idNOT IN8d68a5c7835d3210e039c596feaad3f4"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>cd68a5c7835d3210e039c596feaad3f3</id>
+        <name> AI Training Assistant &amp; Personalized Learning Path</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 11:37:30</sys_created_on>
+        <sys_id>8d68a5c7835d3210e039c596feaad3f4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 11:37:30</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=8d68a5c7835d3210e039c596feaad3f4"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=cd68a5c7835d3210e039c596feaad3f3^sys_idNOT IN4b78210b835d3210e039c596feaad31d,b278210b835d3210e039c596feaad314"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value=" AI Training Assistant &amp; Personalized Learning Path">cd68a5c7835d3210e039c596feaad3f3</model>
+        <model_id>cd68a5c7835d3210e039c596feaad3f3</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_cd68a5c7835d3210e039c596feaad3f3</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 11:37:54</sys_created_on>
+        <sys_id>4b78210b835d3210e039c596feaad31d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 12:18:50</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=4b78210b835d3210e039c596feaad31d"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value=" AI Training Assistant &amp; Personalized Learning Path">cd68a5c7835d3210e039c596feaad3f3</model>
+        <model_id>cd68a5c7835d3210e039c596feaad3f3</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_cd68a5c7835d3210e039c596feaad3f3</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 11:37:54</sys_created_on>
+        <sys_id>b278210b835d3210e039c596feaad314</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 12:18:49</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=b278210b835d3210e039c596feaad314"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=cd68a5c7835d3210e039c596feaad3f3"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=cd68a5c7835d3210e039c596feaad3f3"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=cd68a5c7835d3210e039c596feaad3f3^sys_idNOT IN267821c7835d3210e039c596feaad3b4"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value=" AI Training Assistant &amp; Personalized Learning Path">cd68a5c7835d3210e039c596feaad3f3</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 11:37:52</sys_created_on>
+        <sys_id>267821c7835d3210e039c596feaad3b4</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 12:18:50</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VZ227jNhD9FUFPLeACutixnbetk0UDpAlqe9uHIBUoibSJ0pRLUUq8i/x7h7rYsi6OL3LqPC1E0uSZwzNnhtmnHzpDLmb6tT5FLsN6R6dcYsERm66WGIalGnY4Wqi5BeI+koFY6ddSRLijExEspnixZEjCYoJYCIOB8LHQr82OHiMW4ckqvPNhJ/h9sk22p55Nw/erYw66Vt8YODOBMZ87hhNGoUSUI5cyKleOFPBB+cwR2IPt4bc+DeHU1Z/ZFpOt9do0W6+N8/XenDJfYK5fPz139CUSAEUqmD9KUxLidrZI0R7S6KmKwiMeGlrY8GzTtizDsAZd072yXdPybYQNA9aVGS1FLWuI3VCGXyXmPvbXbFY4Fxj5j5yt1ivmcGUpvwv0GtLvsPvAUOsIhqg8nM6tP52MunTYmwfUw49LSQOejqQ408mARQv+kOJXpGOCIiZz0mEkCmE/vFSQFYgMEZnMg5dxfuBXypPoskkWeIitv5CUgrqRxKG6CkIZXIqTchMGkUjQj29Hj+Mb568v09Fvt2NnfDuZju9G09sb/S2Jy/k3UjumCDMsThrO21opXylm6gJ5tHABTUcPPUGX8osnaZxr962zyYdRwH2asFLJCS+fCrdzIo9+V1IYRmNaeIUT89T4+/aPqtjTweMUPSpiTxR9dYWQj1GDol1SUHSRkxrQsoaeYty7tJ2N7CPurmH8T/LOTO9Ydb8gLkNHBg7yfafAEpgBbKxCDHzMbjbnwTidzSAhKF9GMnxX7mlsb+9qW0QcfuCs76Oq8IS2NX/3NAQ0T5CfOTcZYHKf7TiOuBZwzYsEkCI1uFct311LUCktkLsFmmXMkglm2JMFMZBvYfHrdxqG4OAF9OvDk5Hq6WxVhJDb7SmHPreZ3lXS41I8pTQ/Psfz20vy2zQJcTGxjL7KbtOwXWIafaOHiG8bhmcV8rsKsRG7LAnlLHl+WJaHiUTZHpooE5+BN4o5spei4+10yElQwsnMZNQONLMlaJaCVjJF+yBXXIs1Hb7Z1uyu0FruFZAfI/iFn8e4Ty+why8SFryA3x7hiSQQeCaCiPtlb1J7ahT+3VrRkhu6yPtn97GbFdpP2bX9fGnOuKE9Fy7iq7N5ok1Md4i72AArtMEF3d5w6HrIIqR/1ceWWfLEDbhaxJ/CC98RQ1ynpiZfrNVzXJcGBzjiCQAr7ngwwNN9MZNrrSumc5/D/17mmDsAVThMOVzFBmeM+jifa9cDKkfHm6xvywfus6DU6WQw9Hpmv+/14dUDLkC62EVm1+qhYf/KHvRKLlCBtwu6rGHrQ95C4SpMgDQ4xLd06rKe/eeUcoilVIXr8HqerEfpAYXKqq5ES0wmEJqiU7vbLNQmGOpk8hpurb4Hcl6p7HD0rzC+dbTqAx8C/ksNnDZfXxweAvtQ0wDl0hqPkkjibdbP9CTD3UFvSOx64yHDOuPZQGwGf/GNyJ4CiRulVteR7JuQcW1eN7YQR6RYSTzF3mJH89MWKWbrpFjnI8U+ueHKM7TxHXoM2E9U2JJu4/jqFnDsBKTWvSnRsj88Yl9zV5qcYyCTQU+t/ktFndtmPUmb40p5g2Et62Paq1yK5nLYN4EGE5r4kMDPU75KUviIFzT2+6jXsxt652H5BV0H850oLr6YHSycuE6HOyvaYfuW96ytaYW82tbJntWq1ajrS9ZpUdcWrfeiPr0c7Xr/16C40ELz/B89cIgsEiAAAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=cd68a5c7835d3210e039c596feaad3f3^sys_idNOT IN0d6de5c3839d3210e039c596feaad373,46c8a90b835d3210e039c596feaad31d"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value=" AI Training Assistant &amp; Personalized Learning Path">cd68a5c7835d3210e039c596feaad3f3</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 11:59:20</sys_created_on>
+        <sys_id>0d6de5c3839d3210e039c596feaad373</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 12:18:50</sys_updated_on>
+        <ui_id>7aa52319-63ab-4b7f-89e6-5d265cbad3ca</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0d6de5c3839d3210e039c596feaad373"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value=" AI Training Assistant &amp; Personalized Learning Path">cd68a5c7835d3210e039c596feaad3f3</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 11:39:12</sys_created_on>
+        <sys_id>46c8a90b835d3210e039c596feaad31d</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 12:18:50</sys_updated_on>
+        <ui_id>05adcb51-a922-4958-9752-0179d9b8b564</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+18e28j2ZXfV7ktbANqjCjr1S/+M2GTJYluvoakWtN2O0KRdSnWqFhFVxWl5kwMOMHuYrNw7FnPODAWdpwsdmHA2EWyfwQIEOTL9BeIP0J+55x760GpPbO7Yw0WqUEbFsl7q+4997zP757vf7ble1v1rb0Db2//+f6T6eH+4eHB3t7Bs6P9yZPDyf6Bd+hqrbd2tkJ3oTHy2g1WOsFn/gNfuP5FoN049MPLi2Xghm9We3uH3u9/87f/WTXaajxstHvt3olqjEbt0bjRG6uaGjjDUb/X6LS/57RUx2kMecSgMT59E74Jz3UwjRZapZFaR6tYJaskdf3QnfiBn65VGuMDXqY+wY+hXj9QvehGNZLET1J649xNlBu6wfpT7ckD4ijQO8rTSzdOFzpMd/C7lz9nEXmrgF83jbWbauWqKV4ZLXx6gt2b0m+XOvZ1ONXqE/ysZlFMj9+lJb/78t/fwz960+9/88Vfq9f9s2GZiIe1c8d5WaBlp9Gj4S/cBHuIQiGEDkGKgEig/FCNynQdG3rsqLmONZ3iwdNE5jXatVjjTDDTK5Ikmc410a5+vzTgre7X1XH/rNdqjNv9nuLlPlGN88bQ6Tmj0ZuwtYrd1I/CujqoHao5tpHQ3K4cNmafYS8xKBB6tJUNYoBu/jRR24d7auGHq1Qnj7DDX32hzucuiJdsMiUx1M18rfxULdw01fQyGn4SRBM3AOGv/TgKifL4NJ27QaDDS52o6FrH176+kdGvidhRfOmG/qe8eHsKG2+jo/CZlWVeG3u49r0Vnn2dlB6Ab/zF0p2mxDk//e+qY4+uP/lET1P/WhcJgQfH+vbLwPLLtEi9g7ostZWJlF2oU9pom1+tto8eb1BxqBPMhyTh4clqsaSlEksyt+WCKoOb2C1+vnETyGaSQkYXCRNcL3xIPZ6QUQErj9e1ZKmn/syf3tpJRvcCuUk50KtjcPKUKPOV9GpGYYi/cwViFZXn+sFa3UTxVYFWh5jgxhNs4DiK0mXsQ/iOV6HnCo3AY0/ex2PQQzJzZmd+KANOofDw0oV2kxUOzIzaIMdoGi3B6DvqQPTdYT6AdFmAxWvPUFgewCTgowAZoQgvfaLUe+nQpQOJb62xxDBQV79W51pfqX1S0TpJaNt19TKMbgLtXWrVnOvplfpo5X+qtveLfKKUGrhYLwkn8WVdPd17qP4d2DXwwf3QQw0I2sK86J61DyRgMGw0x+1mo6Mag0EHf5AiKumd3cd3aJ6jOoREx5dr4qME0s+j1VhP56H/Q5jWOxii7YFo/mzNZkgmizRYkSGeS8C2WsY7P1z5S1bzegY5IKO1VhMNo7WMwdv+1ErA6atGU0UQv4XRF6WTpxEd/3Ke0nuJhZbRDQ58Aet6qUU+38scjeUSsiCLrSXuNctJtscCPR7X1blLfNTNHqte0FIHdql36A+ZUVQeS9a6lvexoivokVQLO/PaY31NVIzCwiNqlj4w5/7bFMKUmMERXpxYIpwTsW/4nV9r89B7gezkJluoPenC1p/U5clQh1bwjB0b6ul6GtBT79AOPMVdeWRrdDqPvCiILtdWsdqJ2MJl7C5UotPVMlOkyyjJTlPsxFRYyYzw4+kqcOEpYMnRYq1Ioqc+dvOHFEFLJ/6lVdC5EoFyTH2XhmyogoOSKiBO8afCfaOpDt3Yj3DmB3tfQxccZDpANYIA3Ol9C7oAGh5+Vwvu2Gl7YE+w2xiNneHrr/JDnmL/3rULheltuiCjTBLvYIIhJOvGneAJRh9A8erL2M35+yTWOlSTlR+wf8P23Y09PKzjOK0dpdPprnnYaMXCCvMIfVK2mUafjE5wrssozngHHghOjdb91QbCtRu8w5N4VqeZd3lg7Zx77lAAL+y+XGwRfAFugiFKNHvld21hlLpXeh4FcHVAskuraTbVXXPuwj8oSDk/8JJpWeJnGtxl+2tJkhPoKz2IF5oDHPcOB2WxLOuI53WctRvUzqM48GCoscVRCtm/kyqj1ZTUFnYVxTRiFkdQAFDuJNJFtzBTk0lC7gA79DggHj+DF0OK0DBavy3RFMIrFc02V2y0jBn8omRi5HG+8croJR77xe8lC38ns8xDyHV+6y5E/xgVcuyTV1vUIKTXYj3XYYLHKAcTNhz3f4r6wNgmeeUwBEFgYkOzFVJeidqvHd53yAd6IbAdnTWbCG3U8bDRdc77w5f042h81nqtRs1Tp3XWcdTQafa7XceERaN6IQIsnyIzymwVmLPHdq0vQQ5x3VD7z1R/MG534ePIe/C3Qw+tyVG33HVSV2MYdM9d74A+Xmj+HM+h5/BXNnTsg+HxZkyBYojk7Lef1/bhF3YfgTmV48ZQQo0ZmfEI690GodWg+4ge0biOfI/mQYetcSg8PdlRx7FPX7h2UkKD4S2BQUaafV0wVXiZzuvq6HEt16Lqxk/nan+vJp/VBEHFlfiRP/sfvEtFdGyPQcox73ccUUBjY2R44NhfXT2pPbMqvUa2NwuRB/DFChpfLaF2bsA+NI7YNdDi9YEqsNYYesg/Q6hngX7rQ7HzvlscUTSzcA+P3KvlrK3YYVt5a4Qe6yRLD2RZgNH4NXiCj7D9PeYI7MWkSHzxKX2bJAn8Kx2s89geEjXTMaU7EiZAGwaGhRIiBs815dW8wlNgrD9Qp9CASQ3LadAI6EnNJNlw80Gx41jDAYRehYv66afYQqz9EDoWsaB9tdAS1HaM6NdF7yVG77Es8pqtbqEZg0xjFBwKcsUW2vMpq0M+MqIevMi37lnmkN2nMP/8v7EwG3kaQJ77QyvbNGIwdAaNoaQ1RmP84Zy0Wej2d9W7X/0ZGDtVqyWMB/iMtokDFB7gAEBtg7A63QE7BUENOhp8dCATXwQRIi1QSJMnoFKSSLJu2ZFvU2ydKjDHQmuyZKQ7D2VyK7oJg8j1KL2hY58CV5obzWbEv8plffImPJLRL7Ve3jZvnLDDAdHEMEqJRR7LeBvg0Bzey2Tlees7MwLwqM6GxNw2swjKPJGnjGHi5cHZTKyaDp7cnkkE35f4LZUwQB3tPcT+nsrcgbsCi10LPyO2BvcHFORj3JUuJkGeyXgjxDozdxlDT/SMsihuZqAw6blMkqAoAr3gvdlnmrRBMZTDWe+ZGcmVooCJjTaN8fxkuhLNhtesFiz1Q2cMPUUMM3aap732R2fCMIZjhppSTIYypPnwnIMjo5m2iW04sJzNsGFQZN/wy1i703m2cyKKi08B2OVyBT7jeDKnpoQiNN1wTFOSqbPATeZT9jzp3ImYnp6xL8X6ev/IElSyKkSZq0xt4KVQhxKz5AlYzDKMY4NEm9GgcdmKaavRKrW8ds9p2r9UzscDpzl2Wqp/NoY5cUY2OHjh9Jzj9pjF/WxJSjy3x9PMOuwQQ2ATcEMm4KcJ56jZMr/s9c87TuvEyZ5cN466UOHOPF4eykn6W8ewIoXQsekGFPtRbImfKZ6IYQPS2/kdz03dcl7CBCE7Eu5KumkzGoyW5B6vQmMbaHoh8ViOMMhG+LE2wkNDG/jBrO6r/P3NuDPP04xetjsdSyrwGy1NTSjTu5Gg5eDaZhWzWN5EWsVg3qbgzNj3BMJlJ9nh6IMCMhuQsGBvbALSCGKUAg1dCDM2FmwjjjdhszF0nGHGYWazgziaiT9E6Wcdk+E3Iff2tRv4HlzhNcxAHl5Oo8uQ6x8sdamfcLLpMo5u6IDgNgRenlQAu7JfwJFeSrvD2E+iCYxFfKXTLCdDe537yzIvyHPvDLDIz4j9yYoXSvWZKMZEYgLil8sIVogNAhlMdtVwyO3uAOdddHyJX01UgYPBu1xvhWeIW9OAq08LNjm5LBNTJ+9w//HD4pgmDIgacS4LPsmfHOwc7e3V/uRw58ne3neIeuzl4X8JORU10p8Lc9riuz199hB7pCKTUHOzhnDjwt9iM1orhL9ZVDfEouvq2eOH5Ednu1CBuwqhp8FkFEjdu5772Z+rpjMct49NBhQhyEdn7aFDx8EKbgwVTnEdW7eNIL9pAt4yT7KOa4zHFMb0mo7VmlB0g45jvNiSDaZI7flmQS+RQRT48YDcqEw55Wzt9TZiwQ8eFQbPOMCcloJKzUFlYeRoNYFPXohT3UIay5yF2o6WpggDHlaFEtoj3uFoBJeP6IT4rT8UV+a2z6y2bdx58Ahxwl52/JpGSzQsMS8n1w4x6PHGoIFL6tNfusUcY5EzD0oToEVKJ9pyxo02K06YtV+pZnZWWjXAs9hP/X0HyxzyN6qdJCsI4wvEfpyXOo1i/9PoVglyIIpSorBXrJeOo7hulZMIcW4gSbI5//Tln5qEWEDZErYdUFyQ2nU2dRsOHfT0nLOx8Hv0o3t3CP5CDYb9kyGF8PBdmy9x4PTLaxj5qQtTEkHkpaYci8kgoefKlBvUyFsXuXiFs2i8QFzXdcbDdlPC8a7JU1iRwIl8TCf6nAPOVRyTATuh48UPrNQ4IG+H0LVmdBbHFuLTgUZgxhrdTnPgiy046OAHQCnnw+kpHMVy/qrdcUbjfs9RjQ64iZaJnUqdENIIYdAkWPDNMrmHxwZ5IwLUc9vCAs6eKMfPps5YEPEvjIgX/W2xYTSJRKHAMdtzN5jduOsHxtB9tAKXwYEhN6Kkg4ytzhRX/qO+94Dx7xEeDgb94TgrDzij/tkQASPzT/9MqDJ0VK8/BrmJ6G3EAqftkfouBvac1w/KrGOeJxL9W+UsEIKAGRBLw/qRxJVNU82q1n9DpHTD9S7+3yytlQckxxSQ1FVDzNW17+Yqmey9G9AUgYUIXMPl/H8pxDk4+s5TYvqSmshnf/FfVJ9KNtpmYEzyKbGksYmnZEcd1I7UoMsbb7XapMngHmSkq5tkSa5uyWEg3fnBLcNM2tOWQP5Okh6q409iN16Tn4AZ8+imBlnwNKSYc8oS3HAYMNZgPzbVdo1RFGDpDS7hsDEKQAyseGpc8EjSpD/5PKtpZxVzzOv44RWHY3B7dlSezWdnl5w/m//hLf7V33HCeA2KRqslpn83AnmJ3SU+k3j7kn809lw8tUkE1Q7FrknKl+TXQEgW5K1mZu2RyWdYD2UkeedyJrfkczEH/BoObUibhC8oCptCyVvpggUPum9p+8lvVLc/br9qGIZp90btk1NxZQaN0Vio62QpG0UZGsNNf6meHz2ELlkV4UWEk+Lgjbx34yXgo5nw7OlDBT3lw1p5RKtEcDUUv1HQ5cdEGUlSmxnkRU6tms9f485xapzbNaAcu6KDh/LWInDHJAEO97LEIfYwbnf7vXajQxnmfteCjJyhbA6i/mZrPNfGwYXaLKGjCPkFd9/TBIFJIrVYQfnC0fVhcMGqOFhKfNByp1cP3mypmvruruqSZIX60x117E7p0H2b5+e3tVUQwUSkBIdok9kOzAtBEbVYc3KHcl67itYFrZJ5WNacaAqDl1Fai8Jdfulol7wqhNZ9bMNKaWF7frIRHkVLTZURL4piSWCI0QuY2OXUlDFNm7GMvLixCzOV6mCHPTbOYdx7DYFPtOd8DH9z7AyYo0+c8VgyxYignJbabkWgt0/qxSMrmacdTRKJf3w/C2wkG28nwDMsms1DZhlGYzZyLz5LNJIludMemNRRG1Ei/AEYhTW7dsHsrkxZlmwcpTgxZYFgapsCcUqlB2uVp9YfPMqRZuplu/myf3ysmqdO82WnPSLD+e6Xn9tUbCH9Kt9nyVJxNfOtyM+sgQt6t6RQaUDm99hFyteF/OattCT9Xk4vZolJPjIpPtwnyw0RWywmGs4Ei5VBazKuaUJZOevi7tCW2LwIWmNXOey5JwuK2uCdLjkPRqdE+5WEgDb5yEUp0QVSzVaE4pDc9AaYTkAP5FyDUXW6W3KeXjnqBM4T+UwPFNTB72AJ/pEVo6gWTsPR68EerAGwfMoWl2Uh9ZcGmhbS0dsacjrHMV9yLpJ5fxPCes8Y0gHBeLDayRocHF+DRwhBW0LRYlBxX1m1FkEjpfuvD3bBkyeUEeNYYEY+I8Ppeu4CQpADA28jBUMnR6G2OKUxjrhS6LxdggPwtGJEcZhHFMxGZYPjeq5JTZeipl2ucm1ag9XS4/xhCRJr3BrSyPd4Cv/W9S9YAVwQxxQQ073+uUFKE9NtIKXzmlEJ2lss7FLCO6Fa3HuqvALuhUerjRbOgc6ikDaIds/IXor7yxVnW9nmHcNHKRaiuXIGCa4TWkK4oiP75ISnD3XQYgwYAlxOgxAq7DjCnuvqeX1vTzW6IPH+vvnz3T98XvxHM06iyLMzeNiAZhyavzZHQ1uzPNTV0+zpzzcfXihnc61bPTFP285rKV4cQY9IfYqqO6amDxYgg9TJqcI7p5p43dpnkhacXqGoJ6BKPMmESnXVk+ITvc1Cix7RAoVALItZKf9rjbZBVz2vx5hQJ0uyHdlVSMm+LsBCsBuv2sA1HtGLef11OGgmdQZHbDqvEYbt3nH2hUI612FfM+ICTr+pzZ41x2eIurfBbdfw+RyuoMHlM27TuRsvamTeZe/ZGREU0YecqsRgFEyBCq5Tpmi3Dx/Xjuy84hEUQI/sOr0g6AJOec+MHVE9ZYdx0qAb5H3tccYcNu237DFlRwTOqB3YaQzAhdEspjH1Wx1P/USz5zSUgignUey6zmMfTz5kV4Tss3tjoolBv9tv9Yf9vB6pGq3GAB5m3cKxoGwIlJFBGWYkZVBDUv9kNBHtjOLrbAx0e2qTO0tEr4KwIMSjFg/TENQUHCLQ0TykgJlgsIiy0+6bq377X1VerX3R7xNK0JT9+6+cnuo63f7w9UYd1/itg0YTKmDoDJwxpzPUdpcqEhnbPRCok+Ey63QqotO+YljOoZLUyFPz/1kAiGkvNuvjcA8O9vYecurIePVUSXvFKKNGpyNYqSAqOrjmZs1aCre2GGmdVHqLJpwuxXSU2KzFBvy3fYQ3iTenMyl6E2bBwdhpNE/VqN91KLnldEaOedodNWi1/RzPyh5DFRUhDCIvr1TDZk/NrPKGokxyNA0Yjl5uS9P9Xs9pwjnsK+djmGbSCFkJ1pCcS5OFqn7ulExN9vWTaGLGukHthuF8FtsGafURLU2YNvRiE6mcjRzVPevA4nccMnbdBuUh5Bme+oAwzIiyP0C8ocSHQET91l+sFjlNePgrFyciKB+rX4RU918V/zXlKJ3auPFyU682+8Oe0+lQWvu0j0gU/k8BUUUq9d2XP3n35Y//+P8+p1f9B9WE9CnzH32mhWdfZF/L2G2oQMaZPJKx2wvD+XQMj8pjNx6g7vjPjP3VvWz3b2VZo7NutwHVs30LO1Na/5f3sqZfcl23fdKmku643+9ImaMfIlQhB+uEkUoc5UmEV6r71RDMSPgwkLBScE5+eFXEh3A545qAg/REx00Qc0I8IFGsxNzLSwNGG7hLCmNHKcWAfNXiARUSQu8G9o+eaIRP5BeiBT22Zu310oEqb7x0GueN1yzAZ50GQfDYBHF9Qta8o+hRmvd4Lukuo4bq6vtmvT+QH4t3zPBjwV7zALoa1M6qLIRp8qH+v59diXKnZui9Z5+O+82zUcGw0Q9Op91t96ACVKtNuqBpUavQFP+oBvOIoJEjOPLQn6AU6DQjjJsH1txhbwVnRyW9ODL1iP8Ngx/dJHRcYplWhCqCBSANmLoTeKJEk+NYay9akLfzqFgDoXpCHBKqbaMw5QnOW2IkqsVx2fEXxftudfVmC4oYnEc1kXQVT95sKcaDkEcfSSa7OXRot4YWw/bJic2v/vR/qhFiZ4Sn0yvKCoEFFyuCphjmklcTEQint1ZBVJv5YDk3ZdDGL39hpmsDVjDTMoUP/qL7gdtyIwW0S7XLe//dX8nMIJrm9WHiZkpSUFktmvpcvRB8ISNn2Vmjyb/4XCYzmNBOJGw+PIEVIks8carm7sRncMr5KTwc2ftxo2WQxJzVctVji8W9cYOrDK3HL6Kit8BhI/IGP4H7y8kTl6vjFlGRqElA4dosiG5kNI7sytzA2fa0OMK0wSvIcSJqIDS1Gp4wwt4gkmm0pLufRCJams2ne4IS/hbwFXk9QnUb7R68R4JFcPq2D/X4qj06owyBBfgO/CnnwGwytJ5herTP97A2Cpq5w2ycsVuVGINnsM8xFyU3oZkm/50BxeydAEF0ZYAivp5tYEUS3p43hi01eg1XGFEw5VTPlpSNIpNvrg7ahGhdHbvXEUcdUwip1nxKbAsgAWb4QWF4jwKdgAEylH37/W/+0//5v//rZ2bgYWFgUwd6woFSXi2mROBP/yOEtgB4cIxWHs1dKdFQNU57bR78BWcMG81m/6w3brxod9rj14qwST2RcuOA/mGIKwuF3IoktxQL5aRultyinzlaY/sh+u8uzGmtsKcFVGiSQpuSW3qpaQ4zPG/CKjWTuoxtpfFbQEwWIDEFGDT9/NFZ+3tlOPQL2TPUBzFYI1wzVSRcsiGQpM8lZQ5/l7OwwZrDmaGu3bD77IacR5+tpPQmMW7CkcdZUsL3ZjDcmXKvYS2kjIcg4QQ8e0m6JwkI+BxyasOcyfaUnISpG1B0Br+e1R2lRQTs4AZgLriLJn9FoFr2HFpicMyWauLx84nbdaj0xp8yvMehC7EhnXM04cQC3UKOI76XlNxoQXWMY2pawLwmVUU/JFgtoZRWCSwD5sS0btaEx4F7CdNJOoKMQLb1HQosyEJSuBOLSjaX1FO+y05lxSu6cgQRyqfRho7bVE11Pm50+WhztBIozRdJlByosL/UpssYLFMxWfkCajJnnN/SgdZaLNzYXD0ogcOWOUyYcZi1HLp6Q+kTlywIx7m3ltKiE/Xo/VBpUWl4zQRgMeSMgI8WPu5egmiZmGY1qVs1m9odEOskWmjIKa1ln9ZSXEopZUb1qiyXqKaxu1hwIO1FOsmOhJzVB3yixKJP7W0VTg4TqzL3EORf2JcN3MxN0nuHuPxO9V85w2a/S1Fh87TR6Ti9E/ER28eqCHGhtNvJSUfgDYM4ggwu6lws9nJWnLvX4pO82XoTjqJgJdGA5Mr4HPczf2PhT+OoZjJHkqR49+O/sXeU6kryp1acJT1lxnTIsGQjjI9ovAQzBAFG6TGSfYKZDUl+MMg4TYVMmNwHsKAATr8U9mnu3lAdjQQOSiSggy9vlFPWxHBUDLT3DPicxXe1e5QLmjQInOvaPS4idhNM8oAGkiJEPO5a1I7gpQIIW+5BmKEZnMPzfJPBza/wmTFcAHVLJVDBcTMueGPDJppZcJkQ6seUzvjW0ELeXdq7ucLJmg7+fRyBktmbjYu3mQZR29c+KcF3f/7zDNH5KJvEKptzUzN7e8leGCvQx9yNgqcjKoncAxx2ThkSQalXspXYljiRE7pR4EvBRcrOJbam+5jkNoUF817e8QlCHjjlYAMvwTtubboh3XDyFNclKMkGonBqprpPMVMWLIonXNql58/4WlhaoGFe3bYvTK7YvAiaTK7QQm0L7CF7oy0PEwASPgn8NgN0SR58C6AfC+c5hd8maJ9Wo915rbrt5rBfk2+hcUieFafsw1p+9W4HykdRZpJLcDrRuc0m4bobT5Yl7XNLwoPnhO9nU2Iz7QVzV7hOU/gxr/wL+iSzd25qNFbNAvXKIKA8GWrhDtgywxxq7Z6iMN1G5HSmmSkTbK0p5Zi7D7BC7QyYVAAdlBGbH+YtTrJf4Av7l5ekNLK1ZdML46UG3+YSxZoQRXJZRApgZlxjgQEWZyR4HYnX6ZaaGYMosq1CTeX6CGqKmzkt1hbFYaK9Dzm8GvbPx6dggV5r5IwRfPXggBIxzsl1K7TxgSJMNDlHhqfZpv1DUXllO+PLNQtGD4jWNiO7fiJAFCj0JaGMVvntGJMYzgcLQkJiKLpuokjF0114fSmWJR86sEhishYFmEVhSJvxxzP/kqJGpjxiJfr9nnNEX6hBfzSu5Th/bmPVMzjpxvHY4XKvoqpc+dJBoUiyGZeZVAKFT/kVGERFoZffjDwTZADItFro7zRfZWUHa8wCyexBusv18axEIJCeW1Fz/kYLsDSZ/VdQ3rDjOn5ffwHKHcJLLkA5sz4RY8lPEAD07TLInEPHaW0G9TXb2cedTqNVyOKyfXJ6QuXxNILos/K41fSj2BShdrvVRLKG1yBeNF3D8RlDzqlSGKXTBnw0BpplFRKpvYO4ZDUgxindizE3TFn1cTzPF874bIKI8MLkhNYMUJQLKwya0bImylSYsN4UmgUXmNX/shAij6slciA9cO+R7c//Xp1Af5w6nYFq9F4TeIE5ul3oipeDswkCbRQuNYkI1xRUkcNDpuUuIBwT+M1WUafSSL6geeOuBX9Jys22pPqQhLu26TQXFI658yctpA4KnaXMPMoyk86wythABkmN5gTP32KV4ETPKQNidewOwabJcralyK9Wyw9F7ZyeQdduotRzfLpN1pYF7muB08e3Eel3Ycq/M56vMgA5Q5bvAFETLtE+5ttC1mnxzIs5nHgDlEYahiXS4IEELpsLOeHx4LhyzDQR74HhDFkFlSrBc3BHrAVXlLWMYA/C9hdZCuQmK3wmu+Z2i5x+zHkYaZ2YNxAsHeC7H3+5LgzPetdw/jgRHDD7AAtyyMmRdbOWKbxLaA25iDiVGCCrZBVQgLyqjs4kxRPAK6Xv/vrHFvR3f2dZwOKV21huQO42AHk54C4bN0rXlI4SW+ZxmzoCK0o6aAP0lqUSe/otv21MSPyGTWqZKDWDyOYp0fsjztbOlucny8Bdv6oajVaNRqtGo1Wj0arRaNVotGo0WjUarRqNVo1Gq0ajVaPRqtFo1Wi0ajT6zSmZqtFo1Wi0ajRaNRqtGo1WjUarRqNVo9Gq0WjVaLRqNFo1Gq0ajVaNRqtGo1Wj0arRaNVotGo0WjUaZWe3ajT6L5S2qtFo1Wi0ajRaNRqtGo3+C1muajRaNRqtGo3e/a9qNHo3Z1aNRqtGo1Wj0arRaNVotGo0WjUarRqNVo1Gq0ajVaPRqtFo1Wi0ajRaNRqtGo1WjUarRqNVo9Gq0WjVaLRqNFo1Gq0ajVaNRqtGo9+E/qkajVaNRqtGo1Wj0arRaNVo9I/h3laNRqtGo98cQ1WNRqtGo/8/NBpFBByA6cKt+vd/sLMFteIiXNPxVv2zjZ/S9VJfYOU62Kpv2esWShqU7mz5Hr7dO/D29p/vP5ke7h8eHuDonx3tT54cTvYPvENXaxpnH3BMl1sTfBHiffhMAH5Nn+k1+JyaF1xcmxdEsUer2t/b29kCPblevVWfISLSO1sL6rsEnbXeqkN74QuCPPTDYJ2NgE5M8dgtGvs2wfHiUU/2+D8abbpwyIjs44XpwipfT+cR9JdApuSblM7R/AhfYxH2ZDPUv1XP3FWQ2v6t+GaV4Hl6SQunpcg6ZyNo56F9H6WuaZNmzVQsCrJPiNsMKpfORst96YsFbAM3hRWkLCZjKYvdS8S6epeqNHgn1cd2pSa5S/d0d4/xvVyjfgWnmjbRxWMw+Ue8+Ysfrui9sg2z4AveM2/4go8MQ5Np7C9TbkaizTJ/tPOZsMKR/oOssJ+fPDl7sYfP14ZWn30mboV3sb9rcB0/+tHtlrj/bN5tRdMV+yrtlmXcr7FaO3tol7u5fMO4nnn6he8VufabYtqjil3/GOw6efyHGGD6PD/vwjNzln17sf/s6ODp3rMLjjLmF3sXZat7YdHoFxm/bLDzexoFq4zf/pmKmk1NT5b7dbdamvyerVs9XfzOcPvjb4zbn31L3G5W9K+M3d/H5D/4f3dkwpzqsAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=46c8a90b835d3210e039c596feaad31d"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=cd68a5c7835d3210e039c596feaad3f3"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=cd68a5c7835d3210e039c596feaad3f3"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=cd68a5c7835d3210e039c596feaad3f3"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=cd68a5c7835d3210e039c596feaad3f3"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_cd68a5c7835d3210e039c596feaad3f3</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 11:37:54</sys_created_on>
+        <sys_id>4f78210b835d3210e039c596feaad31a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 11:37:54</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_cd68a5c7835d3210e039c596feaad3f3</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 11:37:54</sys_created_on>
+        <sys_id>8778210b835d3210e039c596feaad32e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 11:37:54</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_cd68a5c7835d3210e039c596feaad3f3"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_cd68a5c7835d3210e039c596feaad3f3"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Generates AI-powered personalized learning plans when employees enroll in training.
+</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>ai_training_assistant__personalized_learning_path</internal_name>
+        <label_cache>[{"name":"Created_1.current","label":"Trigger - Record Created➛Sustainability Training Record Record","reference":"x_1842708_greenh_0_sustainability_training_record","reference_display":"Sustainability Training Record","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"05adcb51-a922-4958-9752-0179d9b8b564":["record"]},"attributes":{"":""}},{"name":"05adcb51-a922-4958-9752-0179d9b8b564.record.ai_learning_plan","label":"1 - Update Record➛Sustainability Training Record Record➛AI Learning Plan","reference":"","reference_display":"AI Learning Plan","type":"string","base_type":"string","parent_table_name":"x_1842708_greenh_0_sustainability_training_record","column_name":"ai_learning_plan","usedInstances":{}},{"name":"Created_1.current.employee","label":"Trigger - Record Created➛Sustainability Training Record Record➛Employee","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1842708_greenh_0_sustainability_training_record","column_name":"employee","usedInstances":{"7aa52319-63ab-4b7f-89e6-5d265cbad3ca":["ah_to"]}}]</label_cache>
+        <master>true</master>
+        <name> AI Training Assistant &amp; Personalized Learning Path</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value=" AI Training Assistant &amp; Personalized Learning Path">cd68a5c7835d3210e039c596feaad3f3</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 12:18:50</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>76d1f94f839d3210e039c596feaad3a1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 12:18:50</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=76d1f94f839d3210e039c596feaad3a1"/>
+    <sys_variable_value action="delete_multiple" query="document_key=76d1f94f839d3210e039c596feaad3a1"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=76d1f94f839d3210e039c596feaad3a1"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=76d1f94f839d3210e039c596feaad3a1^sys_idNOT IN76d1f94f839d3210e039c596feaad3a2"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>76d1f94f839d3210e039c596feaad3a1</id>
+        <name> AI Training Assistant &amp; Personalized Learning Path</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 12:18:50</sys_created_on>
+        <sys_id>76d1f94f839d3210e039c596feaad3a2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 12:18:50</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=76d1f94f839d3210e039c596feaad3a2"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=76d1f94f839d3210e039c596feaad3a1^sys_idNOT IN36d1f94f839d3210e039c596feaad3b0,3ad1f94f839d3210e039c596feaad3a3"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value=" AI Training Assistant &amp; Personalized Learning Path">76d1f94f839d3210e039c596feaad3a1</model>
+        <model_id>76d1f94f839d3210e039c596feaad3a1</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_76d1f94f839d3210e039c596feaad3a1</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 12:18:51</sys_created_on>
+        <sys_id>36d1f94f839d3210e039c596feaad3b0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 12:18:51</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=36d1f94f839d3210e039c596feaad3b0"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value=" AI Training Assistant &amp; Personalized Learning Path">76d1f94f839d3210e039c596feaad3a1</model>
+        <model_id>76d1f94f839d3210e039c596feaad3a1</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_76d1f94f839d3210e039c596feaad3a1</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 12:18:50</sys_created_on>
+        <sys_id>3ad1f94f839d3210e039c596feaad3a3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 12:18:50</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=3ad1f94f839d3210e039c596feaad3a3"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=76d1f94f839d3210e039c596feaad3a1"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=76d1f94f839d3210e039c596feaad3a1"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=76d1f94f839d3210e039c596feaad3a1^sys_idNOT IN76d1f94f839d3210e039c596feaad3cb"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value=" AI Training Assistant &amp; Personalized Learning Path">76d1f94f839d3210e039c596feaad3a1</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 12:18:51</sys_created_on>
+        <sys_id>76d1f94f839d3210e039c596feaad3cb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 12:18:51</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VZ227jNhD9FUFPLeACutixnbetk0UDpAlqe9uHIBUoibSJ0pRLUUq8i/x7h7rYsi6OL3LqPC1E0uSZwzNnhtmnHzpDLmb6tT5FLsN6R6dcYsERm66WGIalGnY4Wqi5BeI+koFY6ddSRLijExEspnixZEjCYoJYCIOB8LHQr82OHiMW4ckqvPNhJ/h9sk22p55Nw/erYw66Vt8YODOBMZ87hhNGoUSUI5cyKleOFPBB+cwR2IPt4bc+DeHU1Z/ZFpOt9do0W6+N8/XenDJfYK5fPz139CUSAEUqmD9KUxLidrZI0R7S6KmKwiMeGlrY8GzTtizDsAZd072yXdPybYQNA9aVGS1FLWuI3VCGXyXmPvbXbFY4Fxj5j5yt1ivmcGUpvwv0GtLvsPvAUOsIhqg8nM6tP52MunTYmwfUw49LSQOejqQ408mARQv+kOJXpGOCIiZz0mEkCmE/vFSQFYgMEZnMg5dxfuBXypPoskkWeIitv5CUgrqRxKG6CkIZXIqTchMGkUjQj29Hj+Mb568v09Fvt2NnfDuZju9G09sb/S2Jy/k3UjumCDMsThrO21opXylm6gJ5tHABTUcPPUGX8osnaZxr962zyYdRwH2asFLJCS+fCrdzIo9+V1IYRmNaeIUT89T4+/aPqtjTweMUPSpiTxR9dYWQj1GDol1SUHSRkxrQsoaeYty7tJ2N7CPurmH8T/LOTO9Ydb8gLkNHBg7yfafAEpgBbKxCDHzMbjbnwTidzSAhKF9GMnxX7mlsb+9qW0QcfuCs76Oq8IS2NX/3NAQ0T5CfOTcZYHKf7TiOuBZwzYsEkCI1uFct311LUCktkLsFmmXMkglm2JMFMZBvYfHrdxqG4OAF9OvDk5Hq6WxVhJDb7SmHPreZ3lXS41I8pTQ/Psfz20vy2zQJcTGxjL7KbtOwXWIafaOHiG8bhmcV8rsKsRG7LAnlLHl+WJaHiUTZHpooE5+BN4o5spei4+10yElQwsnMZNQONLMlaJaCVjJF+yBXXIs1Hb7Z1uyu0FruFZAfI/iFn8e4Ty+why8SFryA3x7hiSQQeCaCiPtlb1J7ahT+3VrRkhu6yPtn97GbFdpP2bX9fGnOuKE9Fy7iq7N5ok1Md4i72AArtMEF3d5w6HrIIqR/1ceWWfLEDbhaxJ/CC98RQ1ynpiZfrNVzXJcGBzjiCQAr7ngwwNN9MZNrrSumc5/D/17mmDsAVThMOVzFBmeM+jifa9cDKkfHm6xvywfus6DU6WQw9Hpmv+/14dUDLkC62EVm1+qhYf/KHvRKLlCBtwu6rGHrQ95C4SpMgDQ4xLd06rKe/eeUcoilVIXr8HqerEfpAYXKqq5ES0wmEJqiU7vbLNQmGOpk8hpurb4Hcl6p7HD0rzC+dbTqAx8C/ksNnDZfXxweAvtQ0wDl0hqPkkjibdbP9CTD3UFvSOx64yHDOuPZQGwGf/GNyJ4CiRulVteR7JuQcW1eN7YQR6RYSTzF3mJH89MWKWbrpFjnI8U+ueHKM7TxHXoM2E9U2JJu4/jqFnDsBKTWvSnRsj88Yl9zV5qcYyCTQU+t/ktFndtmPUmb40p5g2Et62Paq1yK5nLYN4EGE5r4kMDPU75KUviIFzT2+6jXsxt652H5BV0H850oLr6YHSycuE6HOyvaYfuW96ytaYW82tbJntWq1ajrS9ZpUdcWrfeiPr0c7Xr/16C40ELz/B89cIgsEiAAAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=76d1f94f839d3210e039c596feaad3a1^sys_idNOT IN3ed1f94f839d3210e039c596feaad3c9,fed1f94f839d3210e039c596feaad3bb"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value=" AI Training Assistant &amp; Personalized Learning Path">76d1f94f839d3210e039c596feaad3a1</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 12:18:51</sys_created_on>
+        <sys_id>3ed1f94f839d3210e039c596feaad3c9</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 12:18:51</sys_updated_on>
+        <ui_id>7aa52319-63ab-4b7f-89e6-5d265cbad3ca</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1d3W7jyJV+lWp3BuhBLFv/tuSLjX+nneme7rU80wjSgadEFiWOSywOWbRaPRkgV7lIFgkwA+RiL3awQIAFFnuTV8oTzCPsOVUkRUqkRMpS204bvjEpsuqcU9/5rTrgb7/bss2t7lbT3K+2+1aT7lUb9Ua1ul/vdPqNjlXd3+tUa4a5tb3l0BGDJz1mCA+vbygP8Ab8a9q+y+nkq+kdY2hz02POVve3v9vecqkHL0vmbXW/m/mp6Oyc9hmHRy+pN2CSXERUzFIlJy5em8IIRsyRV3Z080U4wEn4Czk/gV/gJaSqur3F3knmmAzIsSj32fbWiDomlcKbxHc8Rs1XDp/eGNqOhCEPfV8YNpXMJ3LICBtRm5OxLYeEEk3YzhaO98633wNxjToOZTGQgYG02o5hm0DRVuL2VShS+Pl8+rN1QiXtSS8wZODFkha2wXwtTZNZNODyOHlPP/DKlbZw9CuS9nn0tuDByPlCC3ErHiCxkoEPxDAXZYPMwuTAuNUbivFFROyZ7SgphlLhwqA8vrJ6jHrG8MxmHJfaCUZ9eHZ7i0rp2f1AIpkACg5PTee5UqTiXPAk40wt5Yi6ru0MrlxP3NhqQiB/tDPgcLFjcTGG93174OxQA3ndgdWjO2dw/0Td/op6NjL+EoaBl7/f3vIn/jGnvj9lH+R/9W2A1GthpMnBt68U4PBlw7NdeQhT3bCQ2e+3Q22qdRbh2WxOcZsYc60aVYCCqUYhGrIpCrVp7t6L5LvkC/1DqEu1krqkERWq0iXoj9QqrjWHyJC8WH32q2n1yVGb+6EusRIU1pe0XmwG+wAS/0oDOORNTb6CTizThGq73e+3+629xhSHHcMy9/pWm+4ZjSnuxmA/vRH1rq+U/UyoQ21eH0LLUE4nCtAS6QTYXB6YjLyJiFpEZ6gkfSHAiDmzGgKU7p4p6cYaUr+Vt9HQJFIQWEw+AR8Tk4Q3px5IDqkktk98WK0dcimIHXKVeGObTERARoEv4TEJv6SUL+W2mvdX70I4hHdPMrHyIBRz/QrYWuwI6BTYdHglRULtvvvuGCAomXlV2zECz0MUsZHLxYSx778n80q5/IVy+lqA9NiHiXk+QrX0YdWcwYxW9qKboUY2FmukdlFzCplwSdX7qxwPBftIOLdHtgKE1tr1q4O5EFOsmoKRYSTUYeBRg8FPw3rrVwO0rzvA67wS5D1WDvoFyIygf3w8T3MZ6DdXc0aP2H9w2K8tzLJZO4Wjfgr868hIls8eQfpoBtP90qBuPYL6IwF1azGsjBSQ/KD/DTNkAtg///SXH8kbxoFNhtFzDyJhaju0b3NbTsilBxcgEVIhvxGBRw7PyQtGPXXrNacOhtcXgKLJk7fOW2deS9Y9fMkAarlsIpXrxZLJklYZ1Ws/hlJ3rnnrVzO6EEpWPW2vhTlJ6NjboFptGKZ9Q3w54Uxdmm+3LOHIikVHNp90ySHQz7eJTx2/4jPPtg4IQKIytk057JJ2q+q+wzvewHa6pEpoIMXBWz2yHtB4UqmQ5wAr5pFKJfzByZm6T43rgScCx+wSbjugchWI20wbxPGs1miZbLBNntbNVrXWhn+ax4dnreqnB8SlpgmL1CVNRY4EnFcoB/F3iQGvMm9KUjjzsJaeGPAlvC4ZD8EoJvg5IEoYqAFd0qjD4NFABQ3IEz3d7rCWnt9dNH1iztp+Ur41YA+EDH8xHaF5qrwWY8C4OTVTv4YfHDYhRwxe9UMy3DQVu7AA6Tu4WC+BdHIMNGAxfumSxbJvtJDU5Ao+tVr4Nyd8NwNvSXZDaTxtNBozWAJDJ5yBvgMUAjZkwCkqnk+EQ5jjCc4TYk8+ny2CBbS0k7S02+2kzPGf+t4N1kSvmUPQI4xc4UkKIvMlcwESY+qZpM8AILgcdBYhx0M6ctFikC/EmBz6vu1L9DND6hNDp+vwEhgNXziA5fdwyaO1ddEFabsDt32XGbZlgy3jE8COh5Ujj/iBAabV38lmG9f5c0DHuWMJciTelVPNEKfx0tf10itHU0F9DXwN1il08RHUp/AhzizZJXjPF2BKI12e19NGpqKENiAaviKF200oxc8//fhn7bhjR94LRvDsJFLHRnoa5WnSM4UWrlatfpLWyFYuRKPB0MzO3PJmrs0cJdpXUsoHfczPS2EGnHXzcS7N2Sn1dQ4MyTHzpEIRalPOGLtzfKyLr1OluWr7D2KHVfi6FCadfHi634HyoaqeBJ6S3AqUN8iYsWufPGtX9skQUOuD9ZCUf/rBuTkWI5czVcXW27m34MbyxAj4KLUo+RbnKdu3Wqwzr2sLWF3EaBLspZjMcBdjZg+GYM36gptTyxBaqIgGiFTBzNXJBGy4TwIXRGzE0i4qod0M07KrbFcRv57OYF577MZm4w0Y/v0Mu78uu/73v0UJWeUz5jBPuckUYzkWfo6tmMBqNoHNbAKbBrVa6bhQBwohxX0hpRiF3i8a9M3p6eek1iVnKEWFOaICiDbY3gNyCJEC8OJHQdqwmSYl4PkxypwzUmFzZRhCsrazP8cZt/X1l5gLgS9wTO0fU27hiPq2ASapUSUQvkSWKHp1dii1JCcM0l6JJlzxtueTU+fGBpXCW5ST85ELORJ51mwVGfKYen0Q05kQ0oU8VpIzFJ0eCk1lIbo+d8SYM3PAwM0x45r8e2C/z3llN+DLdOjuIVTvgtpiogmxHjl0XZ521x8IOKegd4MJZgiQEN5oOF8yY+jY3was8NqoHVzINRw6UJk2JCoQAIfs4TDFcPKGQrhNLpgZGLN6dcGMiYHZQFGSEhIlPUgcIXcXPobmoJsRrh8qdBpdNJOo8UPbTUrpJQpwGhh/GAgdmjfUMcB0z5idnkSLPrCLwwiZyrBf544tbYoFk8JIumCUV94Ij5vkmPoMaAlMu/jrZzA5JxhBeWzIHB+mJqfv6Gh10GR7cUgRkbIJubRdv5z3fsoaVt0y85Oweq3TPmsk/Xs1w7+3ivj3ZhbeI38eo6bW2Wub9YR//+G/ZxjEfDbMt28Dz1qr3TKqGQhN1HrywKqvktGhMlURkaPMbAUSNBWT+KRTqdXI4UvyzGX0GvgxAn8ZluZn7IEJQrP0gjkDSEuzJmy2KlplsISpTznWqhW4Jn0PZvZLz/kG4niOdn40spVfz5y2XmmESYvvYvWYUMMTvj5wiZlA6WnjaK6HK5s55znW9KiqhxKsyoKV/iVxQ9dBvgUv/56V5/eCYcULpXwkBBrFzLkvdNjsiEjKIOB6U4tgdV1Hze7pig3wTWVJzZ6Ly7P0NisuL1QrzXFGWBLLL8D8ibwGz6Jjc3D0EXMXeBo3R5vnWAw3FbrE4gxo/wZsvG1NKoauTXYBcdRgFaqEkGAt26fOjV6A9fzqYEO53QX5X+Sq5+1Lp/lJKIDitcjGbC0yHjdtf1WGMa164f5InB4WKP/eGxnt721ORoBLH0KPM9vDiquUbOTKByegTn1zAlJxcCKvLiqc+TsLiGkmiel0OmlTorx3TM8NWHtI4qYFEyLR7ZLaPjHppNTmxhs8exkX8DmkUcbQZuBHPkwdJDf0Ojvr7FeL10lYu1WrVvPN71//mMtpZHyXFUhuGepHqzHnZqdJ+atA4vaZv6AAN7Oms/FeemMsN4LTOQ7x0zkC1hUMGxDlEwpGEw/e2g7wOIiSofzaBDdw24mp92xUegh9JDF0zcKKaxa4GbxkrHPc6gWnRpjKqrf1CeBtNfJY5bZenNsKF7eYAkxtcsObuVgjdx2mlYTetc355lfhWDjICXCaLAtRyLLksmDtHBVfVQmMZNVhxKgfeEtDPb0VPydO1xMDj45uL8lj6jGA1xEsoQW8bFyQrz1h6XwA5GckS9nk2U2yzlwkeQ4rAilsAabJAHhy4J84j14yFjZ+DRy1T8neuUgU5NBqHDHGUMTCPqOioi6aDMfbL2FxsWQ6rPcUVgibi4bIy8rZ//GPWRYi6zwTGhd1pOkJk5MdUQx6ACJolPTujIsBOp6vCDAoVx0HsbPg9jWD5G/IuKv3k824vAsZnnIkEc6XgLowrSHqZ11Lu0RiDglvrfVJaEunqp6vkMWzw1/Ut5vVauUXje12tQrm2QlQ+QT2Z9AbTPTXMcne/ifYDAJ5tFYeyeho1m3Rme2CAhMWTEC/gFgWsk9Wtq5022gIrjd2EOA//6A3jBK8PTsRRO0WP4ns42wsJDZT9Zxf70OdFCsKU7tYmaWHr7DwEAbBDLfABvEWmDoRAoBRqiqj9E83C5VG4REXxjWBKIc5JvXyS1w9Y8jwFEKiBgSGX1V9VN0OS0AOyj3cEy5NSA+Cqi/dsNLWw2Q/kw481kco1n3geTzUp1whUqCqbYmTM+UpkGD0wsMWpJY5+yW9Znj6CKxlY1p/k4Jgu5aP7zPzSemJfy1gNU9sH+hXhb8z4QWjzPkhrHLAg+iKnwCZe5pdll+PEoXMwfHlITkKpITZl5qDjDQ4VvZGNePYAc2p9NiOUqc+QnDmNFloGUj6sFxsdfDsGGm24gOAJoJfb/ATRzgs2yLNHT6bz8bfbpGhx6yI1KcRIyTU3rja8hoPgPFwc8WjHsgglC8t7M0bxdPiVx5RpUil8wsOigGQPsNg7rnw7PexMyyULfcCFRaWjKvCY38b2EZYUHpcVMn8+acf/g88AEjmOcQz/3bLGEtNvgjwM+F7nIN7DMvGhHJAo/LuQ9sn3+hzmk+yl2VhVp6iqtVqFarmupFIfvwfMm92TrEzKtPMpKOQSuRjfkX5AHAlhyOIWsbYU5XNSDzt3/+WMe3heXgCkubsMhzeAF3qkF69ubs3C2mijl7yJTP/+F8ZM7+yLNwzeI7eK9u8B8zHIlNyz/RyCE/jzW1wfU3y+mVRnco5cCsgwVKWCncQufBLVqNyT0pri7mNkD06ah9+WihGW4TsHDUteppZ24GMeud8uvKbV19qpfnqlHz26pJcPj/vPSGgyP+bs8pFD1SnzE7GgerTG+ZNwhQWSwbg2Q3szO7jOWpwqjs6WpsJykMt1v7e1+feclS6KCrw6EvZM/M6IM1xkPVW3vLOOqAl6zt7PH7GWyY0PTqV3ofwjXk3oGl42Dl14LnQckYzpg8wpkxAXgfPa13lWWGalFhqCbFcot1e4HARNdPQHHgH89aP0m/lrT3B2XYipdb1vngURdROKZJrrRjJc3Sn4om4qB7ZbXIMhpv8PrlAF7bPIO6uV+ut1THsqkpDRdrOZGQwD9CsgrqI8IiOr7/+GjBeSc8z37C1yB2upVflVob2XrSkaAf19F3NanTACvxLNafkrc5H3H3SftroHDzIDpS11ZTusMVkqmxNo39wB80meqjEeXB9w0tdfcA2k3BCfbVSk0l46W2AnxXaS1L8ZDaXbJLeVdpKUhQXbirZIBcrtZNkcpHfTJJNfolGkqUsrrONJHOyDTWRZElmd85gLG0f2egGwLptcQcfemwQWXG7Qg22jvaQ1EBZzSEqdinZIJIadLX2kNQQRZpD9OVDON9/R60hKYmu2BiSGmPVtpCZQW7RFJIaqWxLyMMBzB03hKSlvHo7SGqcWzSDpMYp2wqSerloI0hRqJT2xve+zWPqr5u0dnAPGj5S66evNtrusWS+DTR7LJlxM60eSyZdrdEjBE8T8buk42PJ/Ovv9yig0iuF03fczZHQV4MePPZ1PPZ1PPZ1bAxEj30dZfo6PsTxxA03a0yta8OApUu1bag8+eNq3Ug57ds2bqQGu1XbRmqktTVtZAcMd9iykRZYiYaNtHzKtWuk3i3ZrFFSghtv1UjxsnqjRmqYW7VppEZaqUkjW8RrSVTvuAEjYXobkIjew1aMyAHcy3aMFLTmdW31ZowlA6+jFWPJFOtuxCigQw+702KqSu396sEd9lwsWdg76bhYQtOH6rdYQsbGuy2Wzb+hXosl026k00JfLuyzeGylwFYK0BgeXTrCEpyL8bIGi3/+8YcH2ljxMNsnpra9SY2Du2+kUEHRfWqmSAiI7R2so60iHLHdPCjXXzGlRB2FyPB/m++0SEjDZFk03GHPxcfeTqFUJ9VSkVRuepCzsP8qzRUPrIdiRpsfuyk+4m6KFCI67YOs/zIbKcp9mqbA90Tir0Hpr4nMfV4k/CjNUI74zCdpnl++fDH9IM3eLb8F1W61Gu3HT9Lc+mNQ7tism55w3ZC3NX8Q6nf/D/5JmHvLfAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3ed1f94f839d3210e039c596feaad3c9"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value=" AI Training Assistant &amp; Personalized Learning Path">76d1f94f839d3210e039c596feaad3a1</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 12:18:51</sys_created_on>
+        <sys_id>fed1f94f839d3210e039c596feaad3bb</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 12:18:51</sys_updated_on>
+        <ui_id>05adcb51-a922-4958-9752-0179d9b8b564</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=fed1f94f839d3210e039c596feaad3bb"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=76d1f94f839d3210e039c596feaad3a1"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=76d1f94f839d3210e039c596feaad3a1"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=76d1f94f839d3210e039c596feaad3a1"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=76d1f94f839d3210e039c596feaad3a1"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_76d1f94f839d3210e039c596feaad3a1</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 12:18:51</sys_created_on>
+        <sys_id>7ad1f94f839d3210e039c596feaad3ad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 12:18:51</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_76d1f94f839d3210e039c596feaad3a1</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 12:18:51</sys_created_on>
+        <sys_id>bad1f94f839d3210e039c596feaad3b4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 12:18:51</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_76d1f94f839d3210e039c596feaad3a1"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_76d1f94f839d3210e039c596feaad3a1"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>cd68a5c7835d3210e039c596feaad3f3</sys_id>
+        <latest_snapshot>76d1f94f839d3210e039c596feaad3a1</latest_snapshot>
+        <compiler_build/>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=cd68a5c7835d3210e039c596feaad3f3^sys_idNOT INcbd13d4f839d3210e039c596feaad32f"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan/>
+        <plan_id>cd68a5c7835d3210e039c596feaad3f3</plan_id>
+        <snapshot>76d1f94f839d3210e039c596feaad3a1</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 12:18:51</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>cbd13d4f839d3210e039c596feaad32f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 12:18:51</sys_updated_on>
+        <trigger display_value="">fad13d4f839d3210e039c596feaad32d</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=cd68a5c7835d3210e039c596feaad3f3"/>
+</record_update>

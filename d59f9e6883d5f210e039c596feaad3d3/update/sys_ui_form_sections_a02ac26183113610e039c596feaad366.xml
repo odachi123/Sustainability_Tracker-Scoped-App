@@ -49,12 +49,12 @@
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
             <sys_id>a02ac26183113610e039c596feaad371</sys_id>
-            <sys_mod_count>0</sys_mod_count>
+            <sys_mod_count>2</sys_mod_count>
             <sys_overrides/>
             <sys_ui_form display_value="x_1842708_greenh_0_sustainability_training_record" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">a02ac26183113610e039c596feaad366</sys_ui_form>
             <sys_ui_section caption="Related Records" display_value="Related Records" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">242ac26183113610e039c596feaad365</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-11-18 22:14:02</sys_updated_on>
+            <sys_updated_on>2025-11-23 12:50:07</sys_updated_on>
         </sys_ui_form_section>
         <sys_ui_form action="INSERT_OR_UPDATE">
             <name>x_1842708_greenh_0_sustainability_training_record</name>
