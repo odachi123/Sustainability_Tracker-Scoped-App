@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysauto_script">
+    <sysauto_script action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <advanced>false</advanced>
+        <business_calendar/>
+        <condition/>
+        <conditional>false</conditional>
+        <entered_run_end/>
+        <entered_run_start/>
+        <entered_time>1970-01-01 00:00:00</entered_time>
+        <max_drift/>
+        <name>Training Certificate Expiry Reminder</name>
+        <offset/>
+        <offset_type>0</offset_type>
+        <repeat_every/>
+        <run_as display_value="Grace Ameh">6816f79cc0a8016401c5a33be04be441</run_as>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek>1</run_dayofweek>
+        <run_daysofweek>1</run_daysofweek>
+        <run_end/>
+        <run_month>1</run_month>
+        <run_period/>
+        <run_start/>
+        <run_time>1970-01-01 00:00:00</run_time>
+        <run_type>weekly</run_type>
+        <run_weekinmonth>1</run_weekinmonth>
+        <script><![CDATA[// Find certificates expiring in the next 30 days
+var now = new GlideDateTime();
+var thirtyDaysFromNow = new GlideDateTime();
+thirtyDaysFromNow.addDaysUTC(30);
+
+var gr = new GlideRecord('x_algo_gh_training_record');
+gr.addQuery('completion_status', 'Completed');
+gr.addQuery('certification_valid_until', '>', now);
+gr.addQuery('certification_valid_until', '<=', thirtyDaysFromNow);
+gr.query();
+
+gs.info('Found ' + gr.getRowCount() + ' expiring certificates');
+
+while (gr.next()) {
+    var daysUntilExpiry = gs.dateDiff(now.getValue(), gr.certification_valid_until.getValue(), true);
+    
+    // Send reminder email
+    var email = new GlideEmailOutbound();
+    email.setSubject(']]>📋<![CDATA[ Sustainability Certification Expiring Soon - ' + gr.training_module.getDisplayValue());
+    email.setFrom('greenhorizon@company.com');
+    email.addAddress(gr.employee.email);
+    
+    var body = '<h2 style="color: #ff9800;">]]>📋<![CDATA[ Certification Expiry Reminder</h2>';
+    body += '<p>Hello ' + gr.employee.first_name + ',</p>';
+    body += '<p>Your <strong>' + gr.training_module.getDisplayValue() + '</strong> certification will expire in <strong>' + Math.ceil(daysUntilExpiry) + ' days</strong>.</p>';
+    body += '<p>Expiry Date: <strong>' + gr.certification_valid_until.getDisplayValue() + '</strong></p>';
+    body += '<p>To maintain your certification, please re-enroll in the training course.</p>';
+    body += '<p><a href="' + gs.getProperty('glide.servlet.uri') + 'greenhorizon_portal">Enroll Now →</a></p>';
+    body += '<p>Thank you for staying current with sustainability best practices! ]]>🌱<![CDATA[</p>';
+    
+    email.setBody(body);
+    email.send();
+}
+
+]]></script>
+        <sys_class_name>sysauto_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-22 23:02:02</sys_created_on>
+        <sys_id>097ab63a831d3610e039c596feaad334</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Training Certificate Expiry Reminder</sys_name>
+        <sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_update_name>sysauto_script_097ab63a831d3610e039c596feaad334</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-22 23:02:02</sys_updated_on>
+        <time_zone>floating</time_zone>
+        <upgrade_safe>false</upgrade_safe>
+    </sysauto_script>
+</record_update>

@@ -15,7 +15,7 @@
         <label>AI Prediction</label>
         <live_feed_enabled>false</live_feed_enabled>
         <name>x_1842708_greenh_0_ai_prediction</name>
-        <number_ref/>
+        <number_ref display_value="GHAP">2ccdd71983d5b210e039c596feaad323</number_ref>
         <provider_class/>
         <read_access>true</read_access>
         <scriptable_table>false</scriptable_table>
