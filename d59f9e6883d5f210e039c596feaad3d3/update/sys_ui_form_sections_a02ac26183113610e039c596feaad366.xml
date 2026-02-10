@@ -17,44 +17,58 @@
         <sys_ui_form_section action="INSERT_OR_UPDATE">
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-11-18 22:14:01</sys_created_on>
-            <sys_domain>global</sys_domain>
-            <sys_domain_path>/</sys_domain_path>
-            <sys_id>682ac26183113610e039c596feaad369</sys_id>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_overrides/>
-            <sys_ui_form display_value="x_1842708_greenh_0_sustainability_training_record" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">a02ac26183113610e039c596feaad366</sys_ui_form>
-            <sys_ui_section caption="Progress" display_value="Progress" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">a02ac26183113610e039c596feaad363</sys_ui_section>
-            <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-11-18 22:14:01</sys_updated_on>
-        </sys_ui_form_section>
-        <sys_ui_form_section action="INSERT_OR_UPDATE">
-            <position>2</position>
-            <sys_created_by>admin</sys_created_by>
             <sys_created_on>2025-11-18 22:14:02</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
             <sys_id>242ac26183113610e039c596feaad36d</sys_id>
-            <sys_mod_count>0</sys_mod_count>
+            <sys_mod_count>2</sys_mod_count>
             <sys_overrides/>
             <sys_ui_form display_value="x_1842708_greenh_0_sustainability_training_record" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">a02ac26183113610e039c596feaad366</sys_ui_form>
             <sys_ui_section caption="Performance" display_value="Performance" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">e02ac26183113610e039c596feaad364</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-11-18 22:14:02</sys_updated_on>
+            <sys_updated_on>2025-11-25 05:23:49</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-18 22:14:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>682ac26183113610e039c596feaad369</sys_id>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1842708_greenh_0_sustainability_training_record" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">a02ac26183113610e039c596feaad366</sys_ui_form>
+            <sys_ui_section caption="Progress" display_value="Progress" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">a02ac26183113610e039c596feaad363</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-25 05:23:49</sys_updated_on>
         </sys_ui_form_section>
         <sys_ui_form_section action="INSERT_OR_UPDATE">
             <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-25 05:15:49</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>ed346263839d3210e039c596feaad3d4</sys_id>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1842708_greenh_0_sustainability_training_record" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">a02ac26183113610e039c596feaad366</sys_ui_form>
+            <sys_ui_section caption="Recommended Tips" display_value="Recommended Tips" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">a1346263839d3210e039c596feaad36d</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-25 05:23:49</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>4</position>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2025-11-18 22:14:02</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
             <sys_id>a02ac26183113610e039c596feaad371</sys_id>
-            <sys_mod_count>2</sys_mod_count>
+            <sys_mod_count>3</sys_mod_count>
             <sys_overrides/>
             <sys_ui_form display_value="x_1842708_greenh_0_sustainability_training_record" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">a02ac26183113610e039c596feaad366</sys_ui_form>
             <sys_ui_section caption="Related Records" display_value="Related Records" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">242ac26183113610e039c596feaad365</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-11-23 12:50:07</sys_updated_on>
+            <sys_updated_on>2025-11-25 05:15:49</sys_updated_on>
         </sys_ui_form_section>
         <sys_ui_form action="INSERT_OR_UPDATE">
             <name>x_1842708_greenh_0_sustainability_training_record</name>

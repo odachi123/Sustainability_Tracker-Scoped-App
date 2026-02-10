@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="d3bd4bd18315b210e039c596feaad3e2" label="Sustainability Goal" max_length="40" name="x_1842708_greenh_0_sustainability_goal" text_index="true" type="collection">
+        <element choice="1" label="Goal Type" mandatory="true" max_length="40" name="goal_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Energy Efficiency" sequence="1" value="energy_efficiency"/>
+                <element inactive_on_update="false" label="Carbon Reduction" sequence="0" value="carbon_reduction"/>
+                <element inactive_on_update="false" label="Water Conservation" sequence="2" value="water_conservation"/>
+                <element inactive_on_update="false" label="Waste Reduction" sequence="3" value="waste_reduction"/>
+                <element inactive_on_update="false" label="Renewable Energy Adoption" sequence="4" value="renewable_energy_adoption"/>
+            </choice>
+        </element>
+        <element label="Goal Owner" mandatory="true" max_length="32" name="goal_owner" reference="sys_user" type="reference"/>
+        <element label="Target Value" mandatory="true" max_length="38" name="target_value" type="decimal"/>
+        <element label="Baseline Value" max_length="38" name="baseline_value" type="decimal"/>
+        <element label="Current Value" max_length="38" name="current_value" type="decimal"/>
+        <element label="Progress Percentage" max_length="40" name="progress_percentage" type="integer"/>
+        <element label="Baseline Date" max_length="40" name="baseline_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Sustainability Initiatives" max_length="40" name="sustainability_initiatives" type="string"/>
+        <element choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Active" sequence="0" value="active"/>
+                <element inactive_on_update="false" label="On Track" sequence="1" value="on_track"/>
+                <element inactive_on_update="false" label="At Risk" sequence="2" value="at_risk"/>
+                <element inactive_on_update="false" label="Achieved" sequence="3" value="achieved"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="4" value="cancelled"/>
+            </choice>
+        </element>
+        <element label="Description" max_length="4000" name="description" type="string_full_utf8"/>
+        <element label="Department" max_length="32" name="department" reference="core_company" type="reference"/>
+        <element label="Energy Consumption Records" max_length="40" name="energy_consumption_records" type="string"/>
+        <element label="Target Date" mandatory="true" max_length="40" name="target_date" type="glide_date"/>
+        <element label="Goal Name" mandatory="true" max_length="200" name="goal_name" type="string"/>
+        <element choice="1" label="Unit of Measure" max_length="40" name="unit_of_measure" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Metric Tons CO2" sequence="1" value="metric_tons_co2"/>
+                <element inactive_on_update="false" label="Percentage" sequence="0" value="percentage"/>
+                <element inactive_on_update="false" label="kWh" sequence="2" value="kwh"/>
+                <element inactive_on_update="false" label="Gallons" sequence="3" value="gallons"/>
+                <element inactive_on_update="false" label="Pounds" sequence="4" value="pounds"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="department"/>
+        </index>
+        <index name="index2">
+            <element name="goal_owner"/>
+        </index>
+    </element>
+</database>

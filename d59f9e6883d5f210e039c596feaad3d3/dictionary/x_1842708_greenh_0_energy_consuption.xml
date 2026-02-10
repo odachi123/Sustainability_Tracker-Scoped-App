@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="5015f6998311b210e039c596feaad319" label="Energy Consumption" max_length="40" name="x_1842708_greenh_0_energy_consuption" text_index="true" type="collection">
+        <element label="AI Prediction" max_length="40" name="ai_prediction" type="string"/>
+        <element label="Verified" max_length="255" name="verified" type="boolean"/>
+        <element label="Notes" max_length="4000" name="notes" type="string_full_utf8"/>
+        <element label="Location" max_length="32" name="location" reference="cmn_location" type="reference"/>
+        <element label="AI Quality Score" max_length="40" name="ai_quality_score" type="integer"/>
+        <element label="Sensor ID" max_length="100" name="sensor_id" type="string"/>
+        <element label="Consumption Value" mandatory="true" max_length="38" name="consumption_value" type="decimal"/>
+        <element choice="1" label="Entry Method" max_length="40" name="entry_method" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Bulk Upload" sequence="2" value="bulk_upload"/>
+                <element inactive_on_update="false" label="Automated" sequence="0" value="automated"/>
+                <element inactive_on_update="false" label="Manual" sequence="1" value="manual"/>
+            </choice>
+        </element>
+        <element label="Verified By" max_length="32" name="verified_by" reference="sys_user" type="reference"/>
+        <element label="Verification Date" max_length="255" name="verification_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Department" mandatory="true" max_length="32" name="department" reference="core_company" type="reference"/>
+        <element label="Related Initiative" max_length="32" name="related_initiative" reference="x_1842708_greenh_0_sustainability_initiative" type="reference"/>
+        <element choice="1" label="Unit of Measure" mandatory="true" max_length="40" name="unit_of_measure" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Cubic Meters" sequence="2" value="cubic_meters"/>
+                <element inactive_on_update="false" label="Therms" sequence="3" value="therms"/>
+                <element inactive_on_update="false" label="BTU" sequence="4" value="btu"/>
+                <element inactive_on_update="false" label="kWh" sequence="0" value="kwh"/>
+                <element inactive_on_update="false" label="Gallons" sequence="1" value="gallons"/>
+            </choice>
+        </element>
+        <element label="Sustainability Alerts" max_length="40" name="sustainability_alerts" type="string"/>
+        <element choice="1" label="Data Source" mandatory="true" max_length="40" name="data_source" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="IoT Sensor" sequence="0" value="iot_sensor"/>
+                <element inactive_on_update="false" label="Manual Entry" sequence="1" value="manual_entry"/>
+                <element inactive_on_update="false" label="Utility Bill" sequence="2" value="utility_bill"/>
+                <element inactive_on_update="false" label="Third-Party API" sequence="3" value="third_party_api"/>
+            </choice>
+        </element>
+        <element choice="1" label="Resource Type" mandatory="true" max_length="40" name="resource_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Other" sequence="5" value="other"/>
+                <element inactive_on_update="false" label="Natural Gas" sequence="1" value="natural_gas"/>
+                <element inactive_on_update="false" label="Water" sequence="2" value="water"/>
+                <element inactive_on_update="false" label="Electricity" sequence="0" value="electricity"/>
+                <element inactive_on_update="false" label="HVAC" sequence="3" value="hvac"/>
+                <element inactive_on_update="false" label="Renewable Energy" sequence="4" value="renewable_energy"/>
+            </choice>
+        </element>
+        <element label="Facility" max_length="100" name="facility" type="string"/>
+        <element label="Recording Date" mandatory="true" max_length="40" name="recording_date" type="glide_date_time"/>
+        <index name="index">
+            <element name="department"/>
+        </index>
+        <index name="index2">
+            <element name="location"/>
+        </index>
+        <index name="index3">
+            <element name="related_initiative"/>
+        </index>
+        <index name="index4">
+            <element name="verified_by"/>
+        </index>
+    </element>
+</database>

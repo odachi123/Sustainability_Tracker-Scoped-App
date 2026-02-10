@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="f96d9fd583d5b210e039c596feaad38d" label="AI Prediction" max_length="40" name="x_1842708_greenh_0_ai_prediction" text_index="true" type="collection">
+        <element choice="1" label="Resource Type" mandatory="true" max_length="40" name="resource_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="HVAS" sequence="3" value="hvas"/>
+                <element inactive_on_update="false" label="Total Consumption" sequence="4" value="total_consumption"/>
+                <element inactive_on_update="false" label="Water" sequence="1" value="water"/>
+                <element inactive_on_update="false" label="Electricity" sequence="0" value="electricity"/>
+                <element inactive_on_update="false" label="Gas" sequence="2" value="gas"/>
+            </choice>
+        </element>
+        <element label="Actual Value" max_length="38" name="actual_value" type="decimal"/>
+        <element label="Sustainability Alerts" max_length="40" name="sustainability_alerts" type="string"/>
+        <element choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Inaccurate" sequence="3" value="inaccurate"/>
+                <element inactive_on_update="false" label="Pending" sequence="0" value="pending"/>
+                <element inactive_on_update="false" label="Active" sequence="1" value="active"/>
+                <element inactive_on_update="false" label="Validated" sequence="2" value="validated"/>
+            </choice>
+        </element>
+        <element label="Department" max_length="32" name="department" reference="core_company" type="reference"/>
+        <element label="Energy Consumption Records" max_length="40" name="energy_consumption_records" type="string"/>
+        <element label="Confidence Score" mandatory="true" max_length="40" name="confidence_score" type="integer"/>
+        <element label="AI Insights" max_length="6000" name="ai_insights" type="string"/>
+        <element label="Location" max_length="32" name="location" reference="cmn_location" type="reference"/>
+        <element label="Prediction Date" max_length="40" name="prediction_date" type="glide_date_time"/>
+        <element label="Model Version" max_length="50" name="model_version" type="string"/>
+        <element choice="1" label="Prediction Type" mandatory="true" max_length="40" name="prediction_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Weekly Forecast" sequence="1" value="weekly_forecast"/>
+                <element inactive_on_update="false" label="24 Hour Forecast" sequence="0" value="hour_forecast"/>
+                <element inactive_on_update="false" label="Monthly Forecast" sequence="2" value="monthly_forecast"/>
+                <element inactive_on_update="false" label="Quarterly Forecast" sequence="3" value="quarterly_forecast"/>
+                <element inactive_on_update="false" label="Anomaly Risk" sequence="4" value="anomaly_risk"/>
+            </choice>
+        </element>
+        <element label="Target Period Start" mandatory="true" max_length="40" name="target_period_start" type="glide_date"/>
+        <element label="Last Updated" max_length="40" name="last_updated" type="glide_date_time"/>
+        <element label="Target Period End" max_length="40" name="target_period_end" type="glide_date"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Predicted Value" mandatory="true" max_length="38" name="predicted_value" type="decimal"/>
+        <element label="Accuracy Percentage" max_length="38" name="accuracy_percentage" type="decimal"/>
+        <element label="Low Accuracy Flag" max_length="40" name="low_accuracy_flag" type="boolean"/>
+        <element label="Model Used" max_length="100" name="model_used" type="string"/>
+        <index name="index">
+            <element name="department"/>
+        </index>
+        <index name="index2">
+            <element name="location"/>
+        </index>
+    </element>
+</database>

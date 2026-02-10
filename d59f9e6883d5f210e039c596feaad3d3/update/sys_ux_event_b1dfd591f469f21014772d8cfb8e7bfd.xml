@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_event">
+    <sys_ux_event action="INSERT_OR_UPDATE">
+        <description/>
+        <event_name>MODAL_SELECTED_RELAY_71df19913e69f21009abca47de931e1f</event_name>
+        <explicit_api_name/>
+        <interfaces/>
+        <label>Toggle Modal Relay</label>
+        <props>[{"name":"modalId","label":"Modal","fieldType":"string","interfaceApiName":"global.modal","valueType":"string"},{"name":"showModal","label":"Show Modal","fieldType":"boolean","valueType":"string"},{"name":"displayOptions","label":"Modal display options","fieldType":"json","valueType":"string"}]</props>
+        <required_translations/>
+        <schema_version>1.0.0</schema_version>
+        <sys_class_name>sys_ux_event</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-30 10:46:29</sys_created_on>
+        <sys_id>b1dfd591f469f21014772d8cfb8e7bfd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Toggle Modal Relay</sys_name>
+        <sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_update_name>sys_ux_event_b1dfd591f469f21014772d8cfb8e7bfd</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-30 10:46:29</sys_updated_on>
+    </sys_ux_event>
+    <sys_translated_text action="delete_multiple" query="documentkey=b1dfd591f469f21014772d8cfb8e7bfd"/>
+</record_update>

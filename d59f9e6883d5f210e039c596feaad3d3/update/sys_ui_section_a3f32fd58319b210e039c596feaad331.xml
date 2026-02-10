@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
     <sys_ui_section caption="Training Information" section_id="a3f32fd58319b210e039c596feaad331" sys_domain="global" table="x_1842708_greenh_0_sustainability_training_record" version="3" view="">
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>number</element>
+            <element>numbe0</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-11-18 22:14:02</sys_created_on>
-            <sys_id>282ac26183113610e039c596feaad375</sys_id>
+            <sys_created_on>2025-12-06 23:06:45</sys_created_on>
+            <sys_id>e0d2879383613210e039c596feaad3e9</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Training Information" display_value="Training Information" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">a3f32fd58319b210e039c596feaad331</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-11-18 22:14:02</sys_updated_on>
+            <sys_updated_on>2025-12-06 23:06:45</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -18,55 +18,167 @@
             <element>employee</element>
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-11-18 22:14:02</sys_created_on>
-            <sys_id>202ac26183113610e039c596feaad376</sys_id>
+            <sys_created_on>2025-12-06 23:06:45</sys_created_on>
+            <sys_id>ecd2879383613210e039c596feaad3e9</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Training Information" display_value="Training Information" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">a3f32fd58319b210e039c596feaad331</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-11-18 22:14:02</sys_updated_on>
+            <sys_updated_on>2025-12-06 23:06:45</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>completion_date</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-12-06 23:06:45</sys_created_on>
+            <sys_id>64d2879383613210e039c596feaad3ea</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Training Information" display_value="Training Information" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">a3f32fd58319b210e039c596feaad331</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-12-06 23:06:45</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>certified_valid_until</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-12-06 23:06:45</sys_created_on>
+            <sys_id>e8d2879383613210e039c596feaad3ea</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Training Information" display_value="Training Information" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">a3f32fd58319b210e039c596feaad331</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-12-06 23:06:45</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>attempts</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-12-06 23:06:45</sys_created_on>
+            <sys_id>60d2879383613210e039c596feaad3eb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Training Information" display_value="Training Information" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">a3f32fd58319b210e039c596feaad331</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-12-06 23:06:45</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>training_hours</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-12-06 23:06:45</sys_created_on>
+            <sys_id>e4d2879383613210e039c596feaad3eb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Training Information" display_value="Training Information" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">a3f32fd58319b210e039c596feaad331</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-12-06 23:06:45</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.split</element>
-            <position>2</position>
+            <position>6</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-11-18 22:14:02</sys_created_on>
-            <sys_id>282ac26183113610e039c596feaad376</sys_id>
+            <sys_created_on>2025-12-06 23:06:45</sys_created_on>
+            <sys_id>6cd2879383613210e039c596feaad3eb</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Training Information" display_value="Training Information" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">a3f32fd58319b210e039c596feaad331</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-11-18 22:14:02</sys_updated_on>
+            <sys_updated_on>2025-12-06 23:06:45</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>training_module</element>
-            <position>3</position>
+            <position>7</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-11-18 22:14:02</sys_created_on>
-            <sys_id>202ac26183113610e039c596feaad377</sys_id>
+            <sys_created_on>2025-12-06 23:06:45</sys_created_on>
+            <sys_id>e0d2879383613210e039c596feaad3ec</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Training Information" display_value="Training Information" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">a3f32fd58319b210e039c596feaad331</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-11-18 22:14:02</sys_updated_on>
+            <sys_updated_on>2025-12-06 23:06:45</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>department</element>
-            <position>4</position>
+            <position>8</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2025-11-18 22:14:02</sys_created_on>
-            <sys_id>282ac26183113610e039c596feaad377</sys_id>
+            <sys_created_on>2025-12-06 23:06:45</sys_created_on>
+            <sys_id>68d2879383613210e039c596feaad3ec</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="Training Information" display_value="Training Information" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">a3f32fd58319b210e039c596feaad331</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2025-11-18 22:14:02</sys_updated_on>
+            <sys_updated_on>2025-12-06 23:06:45</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>completion_duration_days</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-12-06 23:06:45</sys_created_on>
+            <sys_id>ecd2879383613210e039c596feaad3ec</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Training Information" display_value="Training Information" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">a3f32fd58319b210e039c596feaad331</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-12-06 23:06:45</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>sys_created_on</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-12-06 23:06:45</sys_created_on>
+            <sys_id>64d2879383613210e039c596feaad3ed</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Training Information" display_value="Training Information" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">a3f32fd58319b210e039c596feaad331</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-12-06 23:06:45</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>sys_created_by</element>
+            <position>11</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-12-06 23:06:45</sys_created_on>
+            <sys_id>e8d2879383613210e039c596feaad3ed</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Training Information" display_value="Training Information" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">a3f32fd58319b210e039c596feaad331</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-12-06 23:06:45</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>score</element>
+            <position>12</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-12-06 23:06:45</sys_created_on>
+            <sys_id>60d2879383613210e039c596feaad3ee</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Training Information" display_value="Training Information" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">a3f32fd58319b210e039c596feaad331</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-12-06 23:06:45</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>

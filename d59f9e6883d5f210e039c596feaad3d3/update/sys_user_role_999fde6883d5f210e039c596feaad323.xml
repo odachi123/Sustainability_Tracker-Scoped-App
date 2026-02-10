@@ -4,6 +4,7 @@
         <can_delegate>true</can_delegate>
         <description>Default user role</description>
         <elevated_privilege>false</elevated_privilege>
+        <federated_id>ZlgejLMXxyXzbL7egAsKV3a6AO6q8LiMD9CJ21oBFqA=</federated_id>
         <grantable>true</grantable>
         <includes_roles/>
         <name>x_1842708_greenh_0.user</name>

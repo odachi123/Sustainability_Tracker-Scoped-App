@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="d1a608dd83953210e039c596feaad33a" extends="task" label="Sustainability Initiative" max_length="40" name="x_1842708_greenh_0_sustainability_initiative" text_index="true" type="collection">
+        <element label="Attachments" max_length="255" name="attachments" type="file_attachment"/>
+        <element label="Sustainability Alerts" max_length="40" name="sustainability_alerts" type="string"/>
+        <element label="Budget" max_length="40" name="budge0" type="currency"/>
+        <element label="Estimated Energy Savings" max_length="38" name="estimated_energy_savings" type="decimal"/>
+        <element choice="1" label="Expected Impact" max_length="40" name="expected_impact" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="High" sequence="0" value="high"/>
+                <element inactive_on_update="false" label="Low" sequence="2" value="low"/>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="medium"/>
+            </choice>
+        </element>
+        <element label="Percent Complete" max_length="40" name="percent_complete" type="string"/>
+        <element label="Estimated CO2 Reduction" max_length="38" name="estimated_co2_reductio0" type="decimal"/>
+        <element label="Actual Cost" max_length="40" name="actual_cost" type="currency"/>
+        <element display="true" label="Estimated CO2 Reduction" max_length="40" name="estimated_co2_reduction" type="string"/>
+        <element label="Budget" max_length="40" name="budget" type="string"/>
+        <element label="Actual CO2 Reduction" max_length="38" name="actual_co2_reduction" type="decimal"/>
+        <element choice="1" label="Initiative Type" mandatory="true" max_length="40" name="initiative_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Carbon Reduction" sequence="0" value="carbon_reduction"/>
+                <element inactive_on_update="false" label="Waste Management" sequence="2" value="waste_management"/>
+                <element inactive_on_update="false" label="Green Building" sequence="4" value="green_building"/>
+                <element inactive_on_update="false" label="Renewable Energy" sequence="1" value="renewable_energy"/>
+                <element inactive_on_update="false" label="Water Conservation" sequence="3" value="water_conservation"/>
+                <element inactive_on_update="false" label="Energy Efficiency" sequence="5" value="energy_efficiency"/>
+            </choice>
+        </element>
+        <element label="Actual Completion Date" max_length="40" name="actual_completion_date" type="glide_date"/>
+        <element label="Energy Consumption Records" max_length="40" name="energy_consumption_records" type="string"/>
+        <element choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Draft" sequence="0" value="draft"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="6" value="cancelled"/>
+                <element inactive_on_update="false" label="Submitted" sequence="1" value="submitted"/>
+                <element inactive_on_update="false" label="Approved" sequence="3" value="approved"/>
+                <element inactive_on_update="false" label="In Review" sequence="2" value="in_review"/>
+                <element inactive_on_update="false" label="In Progress" sequence="4" value="in_progress"/>
+                <element inactive_on_update="false" label="Completed" sequence="5" value="completed"/>
+            </choice>
+        </element>
+        <element label="Sustainability Champion" mandatory="true" max_length="32" name="sustainability_champion" reference="sys_user" type="reference"/>
+        <element label="Estimated Water Savings" max_length="38" name="estimated_water_savings" type="decimal"/>
+        <element label="Department" mandatory="true" max_length="40" name="department" reference="core_company" type="reference"/>
+        <element label="Target Completion Date" mandatory="true" max_length="40" name="target_completion_date" type="glide_date"/>
+    </element>
+</database>

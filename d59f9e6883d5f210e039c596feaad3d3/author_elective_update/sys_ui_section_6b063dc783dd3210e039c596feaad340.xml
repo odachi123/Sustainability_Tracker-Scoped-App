@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="Learning Plan &amp; Study Tips" section_id="6b063dc783dd3210e039c596feaad340" sys_domain="global" table="x_1842708_greenh_0_sustainability_training_record" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>ai_learning_plan</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-23 12:37:12</sys_created_on>
+            <sys_id>2f063dc783dd3210e039c596feaad3c8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Learning Plan &amp; Study Tips" display_value="Learning Plan &amp; Study Tips" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">6b063dc783dd3210e039c596feaad340</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-23 12:37:12</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-23 12:37:12</sys_created_on>
+            <sys_id>ab063dc783dd3210e039c596feaad3c9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Learning Plan &amp; Study Tips" display_value="Learning Plan &amp; Study Tips" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">6b063dc783dd3210e039c596feaad340</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-23 12:37:12</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>ai_study_tips</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-23 12:37:12</sys_created_on>
+            <sys_id>a3063dc783dd3210e039c596feaad3ca</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Learning Plan &amp; Study Tips" display_value="Learning Plan &amp; Study Tips" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">6b063dc783dd3210e039c596feaad340</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-23 12:37:12</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>Learning Plan &amp; Study Tips</caption>
+            <header>false</header>
+            <name>x_1842708_greenh_0_sustainability_training_record</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-23 12:37:11</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>6b063dc783dd3210e039c596feaad340</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1842708_greenh_0_sustainability_training_record</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+            <sys_update_name>sys_ui_section_6b063dc783dd3210e039c596feaad340</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-23 12:37:11</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</application>
+        <file_path/>
+        <instance_id>fd4f160b1bea7114fe1b43f4bd4bcb43</instance_id>
+        <instance_name>dev219622</instance_name>
+        <name>sys_ui_section_6b063dc783dd3210e039c596feaad340</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="Learning Plan &amp; Study Tips" section_id="6b063dc783dd3210e039c596feaad340" sys_domain="global" table="x_1842708_greenh_0_sustainability_training_record" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>ai_learning_plan</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-23 12:37:12</sys_created_on><sys_id>2f063dc783dd3210e039c596feaad3c8</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Learning Plan &amp; Study Tips" display_value="Learning Plan &amp; Study Tips" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">6b063dc783dd3210e039c596feaad340</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-23 12:37:12</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.split</element><position>1</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-23 12:37:12</sys_created_on><sys_id>ab063dc783dd3210e039c596feaad3c9</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Learning Plan &amp; Study Tips" display_value="Learning Plan &amp; Study Tips" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">6b063dc783dd3210e039c596feaad340</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-23 12:37:12</sys_updated_on><sys_user/><type>.split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>ai_study_tips</element><position>2</position><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-23 12:37:12</sys_created_on><sys_id>a3063dc783dd3210e039c596feaad3ca</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Learning Plan &amp; Study Tips" display_value="Learning Plan &amp; Study Tips" name="x_1842708_greenh_0_sustainability_training_record" sys_domain="global" view="Default view">6b063dc783dd3210e039c596feaad340</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-23 12:37:12</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>Learning Plan &amp; Study Tips</caption><header>false</header><name>x_1842708_greenh_0_sustainability_training_record</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-23 12:37:11</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>6b063dc783dd3210e039c596feaad340</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1842708_greenh_0_sustainability_training_record</sys_name><sys_overrides/><sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package><sys_policy/><sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope><sys_update_name>sys_ui_section_6b063dc783dd3210e039c596feaad340</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-23 12:37:11</sys_updated_on><sys_user/><title>false</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>-1656618368</payload_hash>
+        <record_name>Sustainability Training Record</record_name>
+        <reverted_from/>
+        <source>72c9d4cb83513210e039c596feaad350</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 12:37:12</sys_created_on>
+        <sys_id>67063dc783dd3210e039c596feaad3e5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ab0b7e2290000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 12:37:12</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>6f063dc74bdd32102c2dd1e07d3023e4</update_guid>
+        <update_guid_history>6f063dc74bdd32102c2dd1e07d3023e4:-1656618368</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 12:50:07</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>2bb0af84cec24ec98ec1d83849582921</sys_id>
+        <sys_metadata>6b063dc783dd3210e039c596feaad340</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Learning Plan &amp; Study Tips</sys_name>
+        <sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package>
+        <sys_parent display_value="Sustainability Training Record">93f3ebd58319b210e039c596feaad32f</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_scope_delete display_value="">01561437bda3458097091ab2be441af9</sys_scope_delete>
+        <sys_update_name>sys_ui_section_6b063dc783dd3210e039c596feaad340</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_6b063dc783dd3210e039c596feaad340">67063dc783dd3210e039c596feaad3e5</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 12:50:07</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Location &amp; Source" section_id="3730319983e9f210e039c596feaad357" sys_domain="global" table="x_1842708_greenh_0_energy_consuption" version="3" view="workspace-energy-management-console-0">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>department</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-30 11:58:08</sys_created_on>
+            <sys_id>7730319983e9f210e039c596feaad35a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Location &amp; Source" display_value="Location &amp; Source" name="x_1842708_greenh_0_energy_consuption" sys_domain="global" view="7320355901e9f210a050af00784d57a6">3730319983e9f210e039c596feaad357</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-30 11:58:08</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>facility</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-30 11:58:08</sys_created_on>
+            <sys_id>f330319983e9f210e039c596feaad359</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Location &amp; Source" display_value="Location &amp; Source" name="x_1842708_greenh_0_energy_consuption" sys_domain="global" view="7320355901e9f210a050af00784d57a6">3730319983e9f210e039c596feaad357</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-30 11:58:08</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>sensor_id</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-30 11:58:08</sys_created_on>
+            <sys_id>fb30319983e9f210e039c596feaad35a</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Location &amp; Source" display_value="Location &amp; Source" name="x_1842708_greenh_0_energy_consuption" sys_domain="global" view="7320355901e9f210a050af00784d57a6">3730319983e9f210e039c596feaad357</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-30 11:58:08</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-30 11:58:08</sys_created_on>
+            <sys_id>7b30319983e9f210e039c596feaad359</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Location &amp; Source" display_value="Location &amp; Source" name="x_1842708_greenh_0_energy_consuption" sys_domain="global" view="7320355901e9f210a050af00784d57a6">3730319983e9f210e039c596feaad357</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-30 11:58:08</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>location</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-30 11:58:08</sys_created_on>
+            <sys_id>7330319983e9f210e039c596feaad35b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Location &amp; Source" display_value="Location &amp; Source" name="x_1842708_greenh_0_energy_consuption" sys_domain="global" view="7320355901e9f210a050af00784d57a6">3730319983e9f210e039c596feaad357</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-30 11:58:08</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>data_source</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-30 11:58:08</sys_created_on>
+            <sys_id>ff30319983e9f210e039c596feaad359</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Location &amp; Source" display_value="Location &amp; Source" name="x_1842708_greenh_0_energy_consuption" sys_domain="global" view="7320355901e9f210a050af00784d57a6">3730319983e9f210e039c596feaad357</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-30 11:58:08</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>entry_method</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-30 11:58:09</sys_created_on>
+            <sys_id>f730319983e9f210e039c596feaad35b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Location &amp; Source" display_value="Location &amp; Source" name="x_1842708_greenh_0_energy_consuption" sys_domain="global" view="7320355901e9f210a050af00784d57a6">3730319983e9f210e039c596feaad357</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-30 11:58:09</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Location &amp; Source</caption>
+            <header>false</header>
+            <name>x_1842708_greenh_0_energy_consuption</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-11-30 11:58:08</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3730319983e9f210e039c596feaad357</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1842708_greenh_0_energy_consuption</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+            <sys_update_name>sys_ui_section_3730319983e9f210e039c596feaad357</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-11-30 11:58:08</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Workspace Energy Management Console 0" name="workspace-energy-management-console-0">7320355901e9f210a050af00784d57a6</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

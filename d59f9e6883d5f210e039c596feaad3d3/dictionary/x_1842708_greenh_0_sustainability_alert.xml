@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="3eb45b158355b210e039c596feaad327" label="Sustainability Alert" max_length="40" name="x_1842708_greenh_0_sustainability_alert" text_index="true" type="collection">
+        <element label="Related Consumption Record" max_length="500" name="related_consumption_record" type="string"/>
+        <element label="Related Lists" max_length="40" name="related_lists" type="string"/>
+        <element label="Acknowledged By" max_length="32" name="acknowledged_by" reference="sys_user" type="reference"/>
+        <element label="Department" max_length="32" name="department" reference="cmn_department" type="reference"/>
+        <element label="Variance Percentage" max_length="40" name="variance_percentage" type="integer"/>
+        <element label="Root Cause" max_length="40" name="root_cause" type="string"/>
+        <element label="Resolution Notes" max_length="4000" name="resolution_notes" type="string_full_utf8"/>
+        <element label="Expected Value Decimal" max_length="38" name="expected_value_decimal" type="decimal"/>
+        <element choice="1" label="Alert Type" mandatory="true" max_length="40" name="alert_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Prediction Warning" sequence="2" value="prediction_warning"/>
+                <element inactive_on_update="false" label="Goal At Risk" sequence="3" value="goal_at_risk"/>
+                <element inactive_on_update="false" label="Data Quality Issue" sequence="4" value="data_quality_issue"/>
+                <element inactive_on_update="false" label="Anomaly Detected" sequence="1" value="anomaly_detected"/>
+                <element inactive_on_update="false" label="Threshold Exceeded" sequence="0" value="threshold_exceeded"/>
+            </choice>
+        </element>
+        <element label="Detection Date" max_length="40" name="detection_date" type="glide_date_time"/>
+        <element choice="1" label="Severity" mandatory="true" max_length="40" name="severity" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Info" sequence="4" value="info"/>
+                <element inactive_on_update="false" label="Critical" sequence="0" value="critical"/>
+                <element inactive_on_update="false" label="High" sequence="1" value="high"/>
+                <element inactive_on_update="false" label="Medium" sequence="2" value="medium"/>
+                <element inactive_on_update="false" label="Low" sequence="3" value="low"/>
+            </choice>
+        </element>
+        <element label="Related Consumption Record" max_length="40" name="related_consumption_recor0" type="string"/>
+        <element label="Acknowledged Date" max_length="40" name="acknowledged_date" type="glide_date_time"/>
+        <element label="Detected Value" mandatory="true" max_length="38" name="detected_value" type="decimal"/>
+        <element choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Resolved" sequence="3" value="resolved"/>
+                <element inactive_on_update="false" label="Acknowledged" sequence="1" value="acknowledged"/>
+                <element inactive_on_update="false" label="New" sequence="0" value="new"/>
+                <element inactive_on_update="false" label="False Positive" sequence="4" value="false_positive"/>
+                <element inactive_on_update="false" label="Investigating" sequence="2" value="investigating"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element choice="1" label="Resource Type" mandatory="true" max_length="40" name="resource_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Overall" sequence="4" value="overall"/>
+                <element inactive_on_update="false" label="Gas" sequence="2" value="gas"/>
+                <element inactive_on_update="false" label="HVAC" sequence="3" value="hvac"/>
+                <element inactive_on_update="false" label="Electricity" sequence="0" value="electricity"/>
+                <element inactive_on_update="false" label="Water" sequence="1" value="water"/>
+            </choice>
+        </element>
+        <element label="Threshold Value" max_length="38" name="threshold_value" type="decimal"/>
+        <element label="Location" max_length="32" name="location" reference="cmn_location" type="reference"/>
+        <element label="Assigned To" max_length="32" name="assigned_to" reference="sys_user" type="reference"/>
+        <index name="index">
+            <element name="acknowledged_by"/>
+        </index>
+        <index name="index2">
+            <element name="assigned_to"/>
+        </index>
+        <index name="index3">
+            <element name="department"/>
+        </index>
+        <index name="index4">
+            <element name="location"/>
+        </index>
+    </element>
+</database>

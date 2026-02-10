@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_datasource_field_attribute">
+    <ais_datasource_field_attribute action="INSERT_OR_UPDATE">
+        <attribute display_value="map_to">f734a634c7320010d1cfd9795cc26094</attribute>
+        <datasource display_value="AI Prediction Table">b230bd5983e9f210e039c596feaad377</datasource>
+        <field>number</field>
+        <source>x_1842708_greenh_0_ai_prediction</source>
+        <sys_class_name>ais_datasource_field_attribute</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-30 11:58:05</sys_created_on>
+        <sys_id>be30bd5983e9f210e039c596feaad3bb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1842708_greenh_0_ai_prediction.number</sys_name>
+        <sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_update_name>ais_datasource_field_attribute_be30bd5983e9f210e039c596feaad3bb</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-30 11:58:05</sys_updated_on>
+        <value>title</value>
+    </ais_datasource_field_attribute>
+</record_update>

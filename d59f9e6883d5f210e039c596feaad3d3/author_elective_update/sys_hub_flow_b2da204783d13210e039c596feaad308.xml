@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="DELETE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>28100</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <compiler_build/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>ML-powered consumption forecasting.</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>ai_monthly_prediction_generator</internal_name>
+        <label_cache>[]</label_cache>
+        <latest_snapshot/>
+        <master_snapshot/>
+        <master_snapshot_digest/>
+        <name>AI Monthly Prediction Generator</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>draft</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 07:08:39</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b2da204783d13210e039c596feaad308</sys_id>
+        <sys_mod_count>25</sys_mod_count>
+        <sys_name>AI Monthly Prediction Generator</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_update_name>sys_hub_flow_b2da204783d13210e039c596feaad308</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 08:55:44</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record display_value="Created 2025-11-23 09:55:29">b343810383193210e039c596feaad3d6</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="DELETE" query="documentkey=b2da204783d13210e039c596feaad308"/>
+    <sys_variable_value action="DELETE" query="document_key=b2da204783d13210e039c596feaad308"/>
+    <sys_hub_flow_stage action="DELETE" query="flow=b2da204783d13210e039c596feaad308"/>
+    <sys_flow_cat_variable_model action="DELETE" query="id=b2da204783d13210e039c596feaad308^sys_idNOT INfeda24c783153210e039c596feaad350"/>
+    <sys_flow_cat_variable_model action="DELETE">
+        <id>b2da204783d13210e039c596feaad308</id>
+        <name>AI Monthly Prediction Generator</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 07:08:39</sys_created_on>
+        <sys_id>feda24c783153210e039c596feaad350</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 07:08:39</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="DELETE" query="flow_catalog_model=feda24c783153210e039c596feaad350"/>
+    <sys_hub_flow_input action="DELETE" query="model=b2da204783d13210e039c596feaad308"/>
+    <sys_hub_flow_output action="DELETE" query="model=b2da204783d13210e039c596feaad308"/>
+    <sys_hub_alias_mapping action="DELETE" query="source_id=b2da204783d13210e039c596feaad308"/>
+    <sys_hub_trigger_instance_v2 action="DELETE" query="flow=b2da204783d13210e039c596feaad308^sys_idNOT IN8f2bacc783153210e039c596feaad3e1"/>
+    <sys_hub_trigger_instance_v2 action="DELETE">
+        <comment/>
+        <display_text/>
+        <flow display_value="AI Monthly Prediction Generator">b2da204783d13210e039c596feaad308</flow>
+        <generation_source/>
+        <name>Daily</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 07:10:01</sys_created_on>
+        <sys_id>8f2bacc783153210e039c596feaad3e1</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 08:30:56</sys_updated_on>
+        <trigger_definition display_value="Daily">89142dc0c32222002841b63b12d3ae8a</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/21SXU/cMBD8K8jP18i5owXyVqk6qQ8tUjnxglC0sTd3ltYfdZyDgPjvrBNzAlrLLzvrnZ0Z+e5ZEHRIohE7Y1GshHEJowPaTQEZ3ZPR2KalZ8FpSD5OoklxxJXoo7c7tIEg8eMeaGDQR41RNLWUK3EEGvFmGn5q5mIGBzazFr65y2V9dSG/yJrvmVw3UvLlrjoY0hGdaO7uVyJA5NmUmZ8/tUwm34A+R62k2qz5SLm+PK+7b5uuXusNIH5lwk9OP2pJ//H73gk+JnQa9cnmP2FEBH3taDq9OHCWi20Lj4N5wkIVsUcWr3BpnspWm4GjnBZYHbxReB2S8W5BEnRUZpSn0brfiwOuNfYwUrotgTIyDsyHIWvOKoqk/ubgH/68LdwaNxssTfIK6FRBStF0Y8IhJ46ElolaCyEYt29D9EczD7MWW82xVT35B146mL2rQGXhFUcE1ZbxHzN8C9FkF7+YhodfZvft3zHvXXwUxe1imh+UULYGqXyiQUUT0ndecHz7dS/3r/LalE3KAgAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>daily</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="DELETE" query="flow=b2da204783d13210e039c596feaad308"/>
+    <sys_hub_sub_flow_instance_v2 action="DELETE" query="flow=b2da204783d13210e039c596feaad308"/>
+    <sys_hub_flow_logic_instance_v2 action="DELETE" query="flow=b2da204783d13210e039c596feaad308"/>
+    <sys_hub_pill_compound action="DELETE" query="attached_to=b2da204783d13210e039c596feaad308"/>
+    <sys_hub_flow_variable action="DELETE" query="model=b2da204783d13210e039c596feaad308"/>
+    <sys_choice action="DELETE" query="name=var__m_sys_hub_flow_input_b2da204783d13210e039c596feaad308"/>
+    <sys_choice action="DELETE" query="name=var__m_sys_hub_flow_output_b2da204783d13210e039c596feaad308"/>
+    <sys_flow_trigger_plan action="DELETE" query="plan_id=b2da204783d13210e039c596feaad308"/>
+    <sys_flow_subflow_plan action="DELETE" query="plan_id=b2da204783d13210e039c596feaad308"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</application>
+        <file_path/>
+        <instance_id>fd4f160b1bea7114fe1b43f4bd4bcb43</instance_id>
+        <instance_name>dev219622</instance_name>
+        <name>sys_hub_flow_b2da204783d13210e039c596feaad308</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow"><sys_hub_flow action="INSERT_OR_UPDATE"><access>public</access><acls/><active>false</active><annotation/><attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes><authored_on_release_version>28100</authored_on_release_version><callable_by_client_api>false</callable_by_client_api><category/><compiler_build/><copied_from/><copied_from_name/><description>ML-powered consumption forecasting.</description><display_name_after_preview/><flow_priority>MEDIUM</flow_priority><generation_source/><internal_name>ai_monthly_prediction_generator</internal_name><label_cache>[]</label_cache><latest_snapshot/><master_snapshot/><master_snapshot_digest/><name>AI Monthly Prediction Generator</name><natlang/><outputs/><pre_compiled>false</pre_compiled><remote_trigger_id/><run_as>user</run_as><run_with_roles/><sc_callable>false</sc_callable><show_draft_actions>false</show_draft_actions><show_triggered_flows>false</show_triggered_flows><status>draft</status><substatus/><sys_class_name>sys_hub_flow</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-23 07:08:39</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>b2da204783d13210e039c596feaad308</sys_id><sys_mod_count>25</sys_mod_count><sys_name>AI Monthly Prediction Generator</sys_name><sys_overrides/><sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package><sys_policy/><sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope><sys_update_name>sys_hub_flow_b2da204783d13210e039c596feaad308</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-23 08:55:44</sys_updated_on><type>flow</type><updation_source/><version>2</version><version_record display_value="Created 2025-11-23 09:55:29">b343810383193210e039c596feaad3d6</version_record></sys_hub_flow><sys_translated_text action="delete_multiple" query="documentkey=b2da204783d13210e039c596feaad308"/><sys_variable_value action="delete_multiple" query="document_key=b2da204783d13210e039c596feaad308"/><sys_hub_flow_stage action="delete_multiple" query="flow=b2da204783d13210e039c596feaad308"/><sys_flow_cat_variable_model action="delete_multiple" query="id=b2da204783d13210e039c596feaad308^sys_idNOT INfeda24c783153210e039c596feaad350"/><sys_flow_cat_variable_model action="INSERT_OR_UPDATE"><id>b2da204783d13210e039c596feaad308</id><name>AI Monthly Prediction Generator</name><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-23 07:08:39</sys_created_on><sys_id>feda24c783153210e039c596feaad350</sys_id><sys_mod_count>0</sys_mod_count><sys_scope/><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-23 07:08:39</sys_updated_on></sys_flow_cat_variable_model><sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=feda24c783153210e039c596feaad350"/><sys_hub_flow_input action="delete_multiple" query="model=b2da204783d13210e039c596feaad308"/><sys_hub_flow_output action="delete_multiple" query="model=b2da204783d13210e039c596feaad308"/><sys_hub_alias_mapping action="delete_multiple" query="source_id=b2da204783d13210e039c596feaad308"/><sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=b2da204783d13210e039c596feaad308^sys_idNOT IN8f2bacc783153210e039c596feaad3e1"/><sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE"><comment/><display_text/><flow display_value="AI Monthly Prediction Generator">b2da204783d13210e039c596feaad308</flow><generation_source/><name>Daily</name><published_version/><remote_sys_id/><sys_created_by>admin</sys_created_by><sys_created_on>2025-11-23 07:10:01</sys_created_on><sys_id>8f2bacc783153210e039c596feaad3e1</sys_id><sys_mod_count>3</sys_mod_count><sys_scope/><sys_updated_by>admin</sys_updated_by><sys_updated_on>2025-11-23 08:30:56</sys_updated_on><trigger_definition display_value="Daily">89142dc0c32222002841b63b12d3ae8a</trigger_definition><trigger_inputs>H4sIAAAAAAAA/21SXU/cMBD8K8jP18i5owXyVqk6qQ8tUjnxglC0sTd3ltYfdZyDgPjvrBNzAlrLLzvrnZ0Z+e5ZEHRIohE7Y1GshHEJowPaTQEZ3ZPR2KalZ8FpSD5OoklxxJXoo7c7tIEg8eMeaGDQR41RNLWUK3EEGvFmGn5q5mIGBzazFr65y2V9dSG/yJrvmVw3UvLlrjoY0hGdaO7uVyJA5NmUmZ8/tUwm34A+R62k2qz5SLm+PK+7b5uuXusNIH5lwk9OP2pJ//H73gk+JnQa9cnmP2FEBH3taDq9OHCWi20Lj4N5wkIVsUcWr3BpnspWm4GjnBZYHbxReB2S8W5BEnRUZpSn0brfiwOuNfYwUrotgTIyDsyHIWvOKoqk/ubgH/68LdwaNxssTfIK6FRBStF0Y8IhJ46ElolaCyEYt29D9EczD7MWW82xVT35B146mL2rQGXhFUcE1ZbxHzN8C9FkF7+YhodfZvft3zHvXXwUxe1imh+UULYGqXyiQUUT0ndecHz7dS/3r/LalE3KAgAA</trigger_inputs><trigger_outputs/><trigger_type>daily</trigger_type><updation_source/></sys_hub_trigger_instance_v2><sys_hub_action_instance_v2 action="delete_multiple" query="flow=b2da204783d13210e039c596feaad308"/><sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=b2da204783d13210e039c596feaad308"/><sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=b2da204783d13210e039c596feaad308"/><sys_hub_pill_compound action="delete_multiple" query="attached_to=b2da204783d13210e039c596feaad308"/><sys_hub_flow_variable action="delete_multiple" query="model=b2da204783d13210e039c596feaad308"/><sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_b2da204783d13210e039c596feaad308"/><sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_b2da204783d13210e039c596feaad308"/><sys_flow_trigger_plan action="delete_multiple" query="plan_id=b2da204783d13210e039c596feaad308"/><sys_flow_subflow_plan action="delete_multiple" query="plan_id=b2da204783d13210e039c596feaad308"/></record_update>]]></payload>
+        <payload_hash>-787123140</payload_hash>
+        <record_name>AI Monthly Prediction Generator</record_name>
+        <reverted_from/>
+        <source>72c9d4cb83513210e039c596feaad350</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 08:55:44</sys_created_on>
+        <sys_id>e353450383193210e039c596feaad308</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19aafed1ff00000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 08:55:44</sys_updated_on>
+        <type>Flow</type>
+        <update_guid>2b5345030f1932104a1d07b868c66607</update_guid>
+        <update_guid_history>2b5345030f1932104a1d07b868c66607:-787123140,a343810302193210a55923388743e2a8:1739550028,4733cdcf81d53210b17cc83c144627b8:-674337259,56f245cff6d532106206d6410eace4a9:-1238898877,83ddf8c36ad53210240886767cb548b1:1487846908,90bd74c30dd5321028ea3ba4e83a5387:-805905777,690d7c43e7d53210a708442de6cb5521:-626700618,ec723c0be555321012378560950790cb:-925223054,47da24c7531532101991525cd3a97b55:-965016181,5b1d280f25153210158a04129a1930f2:1773010190,47da24c7531532101991525cd3a97b55:-965016181,b7eca00f6e153210f37f05899e329e22:-575157962,47da24c7531532101991525cd3a97b55:-965016181,6bbba44bd4153210e29e07a745a94f82:1337440022,47da24c7531532101991525cd3a97b55:-965016181,d49bec0b13153210138fc9001324b943:1128376718,47da24c7531532101991525cd3a97b55:-965016181,513ba00b271532107f1d6c1301265a67:-2089441664,47da24c7531532101991525cd3a97b55:-965016181</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-23 09:01:42</sys_created_on>
+        <sys_db_object display_value="" name="sys_hub_flow">sys_hub_flow</sys_db_object>
+        <sys_id>9cea3c8870684ce399499fc559eb9a01</sys_id>
+        <sys_metadata>b2da204783d13210e039c596feaad308</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AI Monthly Prediction Generator</sys_name>
+        <sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_scope_delete display_value="">01561437bda3458097091ab2be441af9</sys_scope_delete>
+        <sys_update_name>sys_hub_flow_b2da204783d13210e039c596feaad308</sys_update_name>
+        <sys_update_version display_value="sys_hub_flow_b2da204783d13210e039c596feaad308">e353450383193210e039c596feaad308</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-23 09:01:42</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_search_filter">
+    <sys_search_filter action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <ais_search_source display_value="Sustainability Initiative">ae307d5983e9f210e039c596feaad306</ais_search_source>
+        <label>Sustainability Initiative</label>
+        <name>Sustainability Initiative</name>
+        <order>400</order>
+        <search_context_config display_value="Energy Management Console AI Search Configuration">bb2035598ce9f210073e5a4ff3b6d7b3</search_context_config>
+        <sys_class_name>sys_search_filter</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-11-30 11:58:03</sys_created_on>
+        <sys_id>26307d5983e9f210e039c596feaad31b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Sustainability Initiative</sys_name>
+        <sys_package display_value="GREENHORIZON" source="x_1842708_greenh_0">d59f9e6883d5f210e039c596feaad3d3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="GREENHORIZON">d59f9e6883d5f210e039c596feaad3d3</sys_scope>
+        <sys_update_name>sys_search_filter_26307d5983e9f210e039c596feaad31b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-11-30 11:58:03</sys_updated_on>
+    </sys_search_filter>
+</record_update>
